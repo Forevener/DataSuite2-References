@@ -2,6 +2,7 @@
 method:2pl	ref:birnbaum-1968
 method:3pl	ref:birnbaum-1968
 method:3pl	ref:lord-1980	background
+method:a-prime	ref:grier-1971
 method:aft	ref:kalbfleisch-prentice-2002	background
 method:aisp	ref:mokken-1971
 method:akaike-weights	ref:burnham-anderson-2002
@@ -13,6 +14,7 @@ method:auc	ref:hanley-mcneil-1982
 method:auto-arima	paper:forecast
 method:autocorrelation-function	ref:box-jenkins-1970
 method:average-linkage	ref:sokal-michener-1958
+method:b-double-prime	ref:grier-1971	background
 method:bartlett-factor-scores	ref:grice-2001	background
 method:bca-bootstrap	ref:efron-tibshirani-1993	background
 method:benjamini-yekutieli	method:benjamini-hochberg
@@ -35,7 +37,9 @@ method:cohens-h	method:cohen-benchmarks
 method:cohens-w	method:cohen-benchmarks
 method:common-language-effect-size	ref:hanley-mcneil-1982	background
 method:conover-friedman	ref:conover-1999
+method:correction-for-attenuation	ref:spearman-1904
 method:correlation-ratio	ref:fisher-1925	background
+method:correspondence-analysis	ref:greenacre-2017
 method:covariance-structure-gls	ref:browne-1974
 method:covratio	method:dffits
 method:cox-regression	ref:cox-1972
@@ -47,9 +51,11 @@ method:cramers-v-bias-corrected	ref:pearson-1900	background
 method:cumulative-incidence	ref:kalbfleisch-prentice-2002	background
 method:d-separation-test	ref:fisher-1925	background
 method:dagostino-pearson	ref:dagostino-1970
+method:ebic-glasso	ref:chen-chen-2008	background
 method:efa-benchmarks	ref:gorsuch-1983
 method:elastic-net	method:lasso	background
 method:elastic-net	method:ridge-regression	background
+method:elbow-method	ref:satopaa-2011	background
 method:exact-mantel-haenszel	ref:agresti-2002	background
 method:explanatory-measure	paper:WRS2
 method:f-test-variances	ref:fisher-1925
@@ -57,13 +63,20 @@ method:factor-determinacy	ref:gorsuch-1983
 method:factor-determinacy	ref:grice-2001
 method:factorial-anova	ref:fisher-1925
 method:fisher-z-homogeneity	ref:hedges-olkin-1985
+method:fixed-effect-meta	ref:cochran-1954-combination
+method:fixed-effect-meta	ref:hedges-vevea-1998
+method:fixed-effect-meta	ref:hedges-olkin-1985	background
+method:gaussian-graphical-model	ref:epskamp-fried-2018	background
 method:generalized-eta-squared	ref:olejnik-algina-2003
 method:geomin	ref:browne-2001	background
 method:gfi	ref:hu-bentler-1999	background
 method:glass-delta	ref:hedges-olkin-1985	background
 method:goodman-kruskal-gamma	ref:agresti-2002	background
+method:graphical-lasso	method:lasso	background
+method:graphical-lasso	ref:banerjee-2008	background
 method:greenhouse-geisser	ref:box-1954	background
 method:greenhouse-geisser	ref:girden-1992	background
+method:heterogeneity-q	ref:cochran-1954-combination
 method:hittner-overlapping-z	ref:dunn-clark-1969	background
 method:hittner-overlapping-z	ref:olkin-1967	background
 method:hittner-overlapping-z	ref:silver-dunlap-1987	background
@@ -90,6 +103,7 @@ method:mase	ref:hyndman-athanasopoulos-2021	background
 method:mcdonald-omega	ref:revelle-condon-2019	background
 method:mcdonald-omega	ref:zinbarg-2005
 method:median-linkage	ref:gower-1967
+method:meta-permutation-test	method:permutation-test	background
 method:mixed-anova	ref:fisher-1925	background
 method:mle-scoring	ref:birnbaum-1968
 method:model-averaging	ref:burnham-anderson-2002	background
@@ -97,6 +111,7 @@ method:modification-index	ref:sorbom-1989
 method:mokken	ref:mokken-1971
 method:monotonicity	ref:mokken-1971	background
 method:moving-average	ref:hyndman-athanasopoulos-2021	background
+method:multiple-correspondence-analysis	ref:greenacre-2017
 method:nagelkerke-r2	ref:cox-snell-1989	background
 method:naive-forecast	ref:hyndman-athanasopoulos-2021
 method:negative-binomial-regression	ref:nelder-wedderburn-1972	background
@@ -115,6 +130,9 @@ method:percentile-bootstrap	ref:efron-tibshirani-1993	background
 method:person-separation	ref:wright-masters-1982
 method:phi-coefficient	ref:pearson-1900	background
 method:poisson-regression	ref:nelder-wedderburn-1972
+method:random-effects-meta	ref:dersimonian-laird-1986
+method:random-effects-meta	ref:hedges-vevea-1998
+method:random-effects-meta	ref:hedges-olkin-1985	background
 method:rank-biserial-correlation	ref:kerby-2014
 method:rank-epsilon-squared	ref:tomczak-tomczak-2014
 method:rank-eta-squared	ref:tomczak-tomczak-2014
@@ -124,9 +142,12 @@ method:rfi	ref:hu-bentler-1999	background
 method:rmsea	ref:hu-bentler-1999	background
 method:rmsea	ref:kenny-kaneko-mccoach-2015
 method:score-test	ref:sorbom-1989
+method:scree-test	ref:satopaa-2011	background
 method:semi-partial-correlation	method:partial-correlation
 method:sign-test	ref:conover-1999
 method:sign-test-r	ref:kerby-2014
+method:signal-detection	ref:macmillan-creelman-2005	background
+method:signal-detection	ref:stanislaw-todorov-1999	background
 method:silhouette	ref:kaufman-rousseeuw-1990	background
 method:silver-nonoverlapping-z	ref:dunn-clark-1969	background
 method:silver-nonoverlapping-z	ref:olkin-siotani-1976	background
@@ -134,8 +155,12 @@ method:silver-nonoverlapping-z	ref:silver-dunlap-1987	background
 method:silver-nonoverlapping-z	ref:steiger-1980	background
 method:skewness-kurtosis-se	ref:cramer-1946
 method:somers-d	ref:agresti-2002	background
+method:spearman-brown	ref:brown-1910
+method:spearman-brown	ref:spearman-1910
 method:spearman-correlation	ref:spearman-1904
+method:split-half	ref:brown-1910	background
 method:split-half	ref:revelle-condon-2019	background
+method:split-half	ref:spearman-1910	background
 method:srmr	ref:hu-bentler-1999
 method:steiger-nonoverlapping-z	ref:dunn-clark-1969	background
 method:steiger-nonoverlapping-z	ref:olkin-siotani-1976
@@ -143,6 +168,12 @@ method:steiger-nonoverlapping-z	ref:steiger-1980
 method:steiger-pattern-equality	ref:olkin-siotani-1976
 method:steiger-pattern-equality	ref:steiger-1980
 method:stuart-maxwell	ref:agresti-2002	background
+method:subgroup-analysis	ref:hedges-olkin-1985	background
+method:tau2-dersimonian-laird	ref:dersimonian-laird-1986
+method:tau2-dersimonian-laird	ref:viechtbauer-2005	background
+method:tau2-paule-mandel	ref:viechtbauer-2005	background
+method:tau2-reml	ref:viechtbauer-2005	background
+method:tau2-sidik-jonkman	ref:viechtbauer-2005	background
 method:ten-berge-factor-scores	ref:grice-2001	background
 method:thurstone-factor-scores	ref:grice-2001	background
 method:time-varying-coefficients	ref:therneau-grambsch-2000

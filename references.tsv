@@ -16,8 +16,10 @@ biclust	Kaiser S, Santamaria R, Khamiakova T, Sill M, Theron R, Quintales L, Lei
 biotools	da Silva AR (2025). _biotools: Tools for Biometry and Applied Statistics in Agricultural Science_. doi:10.32614/CRAN.package.biotools <https://doi.org/10.32614/CRAN.package.biotools>. R package version {version}.
 brglm2	Kosmidis I (2026). _brglm2: Bias Reduction in Generalized Linear Models_. R package version {version}, <https://CRAN.R-project.org/package=brglm2>.
 brunnermunzel	Ara T (2022). _brunnermunzel: (Permuted) Brunner-Munzel Test_. doi:10.32614/CRAN.package.brunnermunzel <https://doi.org/10.32614/CRAN.package.brunnermunzel>. R package version {version}.
+ca	Nenadic O, Greenacre M (2018). _ca: Simple, Multiple and Joint Correspondence Analysis_. doi:10.32614/CRAN.package.ca <https://doi.org/10.32614/CRAN.package.ca>. R package version {version}.
 car	Fox J, Weisberg S, Price B (2026). _car: Companion to Applied Regression_. doi:10.32614/CRAN.package.car <https://doi.org/10.32614/CRAN.package.car>. R package version {version}.
 clinfun	Seshan V, Whiting K (2023). _clinfun: Clinical Trial Design and Data Analysis Functions_. doi:10.32614/CRAN.package.clinfun <https://doi.org/10.32614/CRAN.package.clinfun>. R package version {version}.
+clubSandwich	Pustejovsky JE (2026). _clubSandwich: Cluster-Robust (Sandwich) Variance Estimators with Small-Sample Corrections_. doi:10.32614/CRAN.package.clubSandwich <https://doi.org/10.32614/CRAN.package.clubSandwich>. R package version {version}.
 cluster	Maechler M, Rousseeuw P, Struyf A, Hubert M, Hornik K (2026). _cluster: Cluster Analysis Basics and Extensions_. R package version {version}, <https://CRAN.R-project.org/package=cluster>.
 cmprsk	Gray B (2024). _cmprsk: Subdistribution Analysis of Competing Risks_. doi:10.32614/CRAN.package.cmprsk <https://doi.org/10.32614/CRAN.package.cmprsk>. R package version {version}.
 # Vendored: the version below is literal, taken from the bundle's own banner (app/import/d3.v7.min.js:1, which d3.version echoes). A D3 upgrade means editing it here – nothing resolves it at runtime.
@@ -30,10 +32,12 @@ energy	Rizzo M, Szekely G (2024). _energy: E-Statistics: Multivariate Inference 
 entropy	Hausser J, Strimmer K (2025). _entropy: Estimation of Entropy, Mutual Information and Related Quantities_. doi:10.32614/CRAN.package.entropy <https://doi.org/10.32614/CRAN.package.entropy>. R package version {version}.
 fabia	Hochreiter S (2026). _fabia: Factor Analysis for Bicluster Acquisition_. R package version {version}, <https://bioconductor.org/packages/fabia>.
 forecast	Hyndman R, Athanasopoulos G, Bergmeir C, Caceres G, Chhay L, O'Hara-Wild M, Petropoulos F, Razbash S, Wang E, Yasmeen F (2026). _forecast: Forecasting functions for time series and linear models_. doi:10.32614/CRAN.package.forecast <https://doi.org/10.32614/CRAN.package.forecast>. R package version {version}, <https://pkg.robjhyndman.com/forecast/>.
+glassoFast	Sustik MA, Calderhead B, Clavel J (2023). _glassoFast: Fast Graphical LASSO_. doi:10.32614/CRAN.package.glassoFast <https://doi.org/10.32614/CRAN.package.glassoFast>. R package version {version}.
 glmnet	Friedman J, Hastie T, Tibshirani R, Narasimhan B, Tay K, Simon N, Yang J, Taylor J (2026). _glmnet: Lasso and Elastic-Net Regularized Generalized Linear Models_. doi:10.32614/CRAN.package.glmnet <https://doi.org/10.32614/CRAN.package.glmnet>. R package version {version}.
 grpreg	Breheny P, Miller R (2026). _grpreg: Regularization Paths for Regression Models with Grouped Covariates_. doi:10.32614/CRAN.package.grpreg <https://doi.org/10.32614/CRAN.package.grpreg>. R package version {version}.
 haven	Wickham H, Miller E, Smith D (2025). _haven: Import and Export 'SPSS', 'Stata' and 'SAS' Files_. doi:10.32614/CRAN.package.haven <https://doi.org/10.32614/CRAN.package.haven>. R package version {version}.
 icenReg	Anderson-Bergman C (2024). _icenReg: Regression Models for Interval Censored Data_. doi:10.32614/CRAN.package.icenReg <https://doi.org/10.32614/CRAN.package.icenReg>. R package version {version}.
+igraph	Csárdi G, Nepusz T, Traag V, Horvát S, Zanini F, Noom D, Müller K, Schoch D, Salmon M (2026). _igraph: Network Analysis and Visualization in R_. doi:10.5281/zenodo.7682609 <https://doi.org/10.5281/zenodo.7682609>. R package version {version}.
 infotheo	Meyer PE (2022). _infotheo: Information-Theoretic Measures_. doi:10.32614/CRAN.package.infotheo <https://doi.org/10.32614/CRAN.package.infotheo>. R package version {version}.
 irr	Gamer M, Lemon J, Fellows I, Singh P (2019). _irr: Various Coefficients of Interrater Reliability and Agreement_. doi:10.32614/CRAN.package.irr <https://doi.org/10.32614/CRAN.package.irr>. R package version {version}.
 kSamples	Scholz F, Zhu A (2025). _kSamples: K-Sample Rank Tests and their Combinations_. doi:10.32614/CRAN.package.kSamples <https://doi.org/10.32614/CRAN.package.kSamples>. R package version {version}.
@@ -41,11 +45,17 @@ lavaan	Rosseel Y, Jorgensen T, De Wilde L (2026). _lavaan: Latent Variable Analy
 lme4	Bates D, Maechler M, Bolker B, Walker S, Jagan M, Ly A (2026). _lme4: Linear Mixed-Effects Models using 'Eigen' and S4_. doi:10.32614/CRAN.package.lme4 <https://doi.org/10.32614/CRAN.package.lme4>. R package version {version}.
 lmtest	Hothorn T, Zeileis A, Farebrother RW, Cummins C (2022). _lmtest: Testing Linear Regression Models_. doi:10.32614/CRAN.package.lmtest <https://doi.org/10.32614/CRAN.package.lmtest>. R package version {version}.
 mediation	Tingley D, Yamamoto T, Hirose K, Keele L, Imai K, Trinh M, Wong W (2025). _mediation: Causal Mediation Analysis_. doi:10.32614/CRAN.package.mediation <https://doi.org/10.32614/CRAN.package.mediation>. R package version {version}.
+metafor	Viechtbauer W (2026). _metafor: Meta-Analysis Package for R_. doi:10.32614/CRAN.package.metafor <https://doi.org/10.32614/CRAN.package.metafor>. R package version {version}.
 method:2pl	Lord FM (1952). “A theory of test scores.” _Psychometric Monographs_, No. 7.
 method:4pl	Barton MA, Lord FM (1981). “An upper asymptote for the three-parameter logistic item-response model.” _ETS Research Report Series_, *1981*(1). doi:10.1002/j.2333-8504.1981.tb01255.x
 method:4pl	Loken E, Rulison KL (2010). “Estimation of a four-parameter item response theory model.” _British Journal of Mathematical and Statistical Psychology_, *63*(3), 509-525. doi:10.1348/000711009X474502
+method:a-prime	Pollack I, Norman DA (1964). “A non-parametric analysis of recognition experiments.” _Psychonomic Science_, *1*, 125-126. doi:10.3758/BF03342823
 method:adjusted-mutual-information	Vinh NX, Epps J, Bailey J (2010). “Information theoretic measures for clusterings comparison: variants, properties, normalization and correction for chance.” _Journal of Machine Learning Research_, *11*, 2837-2854.
+method:adjusted-rand	Rand WM (1971). “Objective criteria for the evaluation of clustering methods.” _Journal of the American Statistical Association_, *66*(336), 846-850. doi:10.1080/01621459.1971.10482356	background
+method:adjusted-rand	Hubert L, Arabie P (1985). “Comparing partitions.” _Journal of Classification_, *2*(1), 193-218. doi:10.1007/BF01908075
+method:adjusted-rand	Steinley D (2004). “Properties of the Hubert-Arabie adjusted Rand index.” _Psychological Methods_, *9*(3), 386-396. doi:10.1037/1082-989X.9.3.386
 method:aft	Wei LJ (1992). “The accelerated failure time model: a useful alternative to the Cox regression model in survival analysis.” _Statistics in Medicine_, *11*(14-15), 1871-1879. doi:10.1002/sim.4780111409
+method:aggregate-dependent-effects	Borenstein M, Hedges LV, Higgins JPT, Rothstein HR (2009). “Multiple outcomes or time-points within a study.” In _Introduction to Meta-Analysis_, 225-238. Wiley, Chichester. doi:10.1002/9780470743386.ch24
 method:aic	Akaike H (1974). “A new look at the statistical model identification.” _IEEE Transactions on Automatic Control_, *19*(6), 716-723. doi:10.1109/TAC.1974.1100705
 method:aicc	Sugiura N (1978). “Further analysts of the data by Akaike's information criterion and the finite corrections.” _Communications in Statistics - Theory and Methods_, *7*(1), 13-26. doi:10.1080/03610927808827599
 method:aicc	Hurvich CM, Tsai C (1989). “Regression and time series model selection in small samples.” _Biometrika_, *76*(2), 297-307. doi:10.1093/biomet/76.2.297
@@ -67,6 +77,7 @@ method:augmented-dickey-fuller	Dickey DA, Fuller WA (1979). “Distribution of t
 method:augmented-dickey-fuller	Said SE, Dickey DA (1984). “Testing for unit roots in autoregressive-moving average models of unknown order.” _Biometrika_, *71*(3), 599-607. doi:10.1093/biomet/71.3.599
 method:autocorrelation-function	Bartlett MS (1946). “On the theoretical specification and sampling properties of autocorrelated time-series.” _Supplement to the Journal of the Royal Statistical Society_, *8*(1), 27-41. doi:10.2307/2983611
 method:average-variance-extracted	Fornell C, Larcker DF (1981). “Evaluating structural equation models with unobservable variables and measurement error.” _Journal of Marketing Research_, *18*(1), 39-50. doi:10.1177/002224378101800104
+method:b-double-prime	Donaldson W (1992). “Measuring recognition memory.” _Journal of Experimental Psychology: General_, *121*(3), 275-277. doi:10.1037/0096-3445.121.3.275
 method:bai-perron	Bai J, Perron P (1998). “Estimating and testing linear models with multiple structural changes.” _Econometrica_, *66*(1), 47-78. doi:10.2307/2998540
 method:bai-perron	Bai J, Perron P (2003). “Computation and analysis of multiple structural change models.” _Journal of Applied Econometrics_, *18*(1), 1-22. doi:10.1002/jae.659
 method:bar-chart	Playfair W (1786). _The Commercial and Political Atlas_. Debrett, London.
@@ -74,7 +85,9 @@ method:bartlett-factor-scores	Bartlett MS (1937). “The statistical conception 
 method:bartlett-sphericity	Bartlett MS (1950). “Tests of significance in factor analysis.” _British Journal of Psychology (Statistical Section)_, *3*(2), 77-85. doi:10.1111/j.2044-8317.1950.tb00285.x
 method:bartlett-sphericity	Bartlett MS (1951). “A further note on tests of significance in factor analysis.” _British Journal of Psychology (Statistical Section)_, *4*(1), 1-2. doi:10.1111/j.2044-8317.1951.tb00299.x
 method:bartlett-test	Bartlett MS (1937). “Properties of sufficiency and statistical tests.” _Proceedings of the Royal Society of London. Series A_, *160*(901), 268-282. doi:10.1098/rspa.1937.0109
+method:baujat-plot	Baujat B, Mahé C, Pignon JP, Hill C (2002). “A graphical method for exploring heterogeneity in meta-analyses: an application to a meta-analysis of 65 trials.” _Statistics in Medicine_, *21*(18), 2641-2652. doi:10.1002/sim.1221
 method:bca-bootstrap	Efron B (1987). “Better bootstrap confidence intervals.” _Journal of the American Statistical Association_, *82*(397), 171-185. doi:10.1080/01621459.1987.10478410
+method:beggs-rank-correlation	Begg CB, Mazumdar M (1994). “Operating characteristics of a rank correlation test for publication bias.” _Biometrics_, *50*(4), 1088-1101. doi:10.2307/2533446
 method:benjamini-hochberg	Benjamini Y, Hochberg Y (1995). “Controlling the false discovery rate: a practical and powerful approach to multiple testing.” _Journal of the Royal Statistical Society. Series B (Methodological)_, *57*(1), 289-300. doi:10.1111/j.2517-6161.1995.tb02031.x
 method:benjamini-yekutieli	Benjamini Y, Yekutieli D (2001). “The control of the false discovery rate in multiple testing under dependency.” _The Annals of Statistics_, *29*(4), 1165-1188. doi:10.1214/aos/1013699998
 method:bentler-invariant	Bentler PM (1977). “Factor simplicity index and transformations.” _Psychometrika_, *42*(2), 277-295. doi:10.1007/BF02294054
@@ -85,7 +98,11 @@ method:bifactor-indices	Rodriguez A, Reise SP, Haviland MG (2016). “Evaluating
 method:bifactor-rotation	Jennrich RI, Bentler PM (2011). “Exploratory bi-factor analysis.” _Psychometrika_, *76*(4), 537-549. doi:10.1007/s11336-011-9218-4
 method:bifactor-rotation	Jennrich RI, Bentler PM (2012). “Exploratory bi-factor analysis: the oblique case.” _Psychometrika_, *77*(3), 442-454. doi:10.1007/s11336-012-9269-1
 method:bimax	Prelić A, Bleuler S, Zimmermann P, Wille A, Bühlmann P, Gruissem W, Hennig L, Thiele L, Zitzler E (2006). “A systematic comparison and evaluation of biclustering methods for gene expression data.” _Bioinformatics_, *22*(9), 1122-1129. doi:10.1093/bioinformatics/btl060
+method:biplot	Gabriel KR (1971). “The biplot graphic display of matrices with application to principal component analysis.” _Biometrika_, *58*(3), 453-467. doi:10.1093/biomet/58.3.453
 method:biserial-correlation	Pearson K (1909). “On a new method of determining correlation between a measured character A, and a character B, of which only the percentage of cases wherein B exceeds (or falls short of) a given intensity is recorded for each grade of A.” _Biometrika_, *7*(1-2), 96-105. doi:10.1093/biomet/7.1-2.96
+method:bland-altman	Bland JM, Altman DG (1986). “Statistical methods for assessing agreement between two methods of clinical measurement.” _The Lancet_, *327*(8476), 307-310. doi:10.1016/S0140-6736(86)90837-8
+method:bland-altman	Bland JM, Altman DG (1999). “Measuring agreement in method comparison studies.” _Statistical Methods in Medical Research_, *8*(2), 135-160. doi:10.1177/096228029900800204
+method:bland-altman-repeated	Bland JM, Altman DG (2007). “Agreement between methods of measurement with multiple observations per individual.” _Journal of Biopharmaceutical Statistics_, *17*(4), 571-582. doi:10.1080/10543400701329422
 method:blomqvist-beta	Blomqvist N (1950). “On a measure of dependence between two random variables.” _The Annals of Mathematical Statistics_, *21*(4), 593-600. doi:10.1214/aoms/1177729754
 method:bock-lieberman	Bock RD, Lieberman M (1970). “Fitting a response model for n dichotomously scored items.” _Psychometrika_, *35*(2), 179-197. doi:10.1007/BF02291262
 method:bonett-sd-interval	Bonett DG (2006). “Approximate confidence interval for standard deviation of nonnormal distributions.” _Computational Statistics & Data Analysis_, *50*(3), 775-782. doi:10.1016/j.csda.2004.10.003
@@ -126,13 +143,18 @@ method:cause-specific-hazards	Prentice RL, Kalbfleisch JD, Peterson AV, Flournoy
 method:cfi	Bentler PM (1990). “Comparative fit indexes in structural models.” _Psychological Bulletin_, *107*(2), 238-246. doi:10.1037/0033-2909.107.2.238
 method:chatterjee-xi	Chatterjee S (2021). “A new coefficient of correlation.” _Journal of the American Statistical Association_, *116*(536), 2009-2022. doi:10.1080/01621459.2020.1758115
 method:chatterjee-xi	Lin Z, Han F (2025). “Limit theorems of Chatterjee’s rank correlation.” _arXiv_. doi:10.48550/arXiv.2204.08031
+method:che-model	Pustejovsky JE, Tipton E (2022). “Meta-analysis with robust variance estimation: Expanding the range of working models.” _Prevention Science_, *23*(3), 425-438. doi:10.1007/s11121-021-01246-3
 method:cheng-church	Cheng Y, Church GM (2000). “Biclustering of expression data.” In _Proceedings of the Eighth International Conference on Intelligent Systems for Molecular Biology_, 93-103. AAAI Press, Menlo Park.
 method:classical-decomposition	Persons WM (1919). “Indices of business conditions.” _The Review of Economics and Statistics_, *1*(1), 5-107.
 method:classical-decomposition	Kendall MG, Stuart A, Ord JK (1983). _The Advanced Theory of Statistics, Volume 3: Design and Analysis, and Time-Series_, 4th edition. Griffin, London.
+method:classical-mds	Torgerson WS (1952). “Multidimensional scaling: I. Theory and method.” _Psychometrika_, *17*(4), 401-419. doi:10.1007/BF02288916
+method:classical-mds	Gower JC (1966). “Some distance properties of latent root and vector methods used in multivariate analysis.” _Biometrika_, *53*(3-4), 325-338. doi:10.1093/biomet/53.3-4.325
 method:cliffs-delta	Cliff N (1993). “Dominance statistics: ordinal analyses to answer ordinal questions.” _Psychological Bulletin_, *114*(3), 494-509. doi:10.1037/0033-2909.114.3.494
 method:cliffs-delta	Cliff N (1996). _Ordinal Methods for Behavioral Data Analysis_. Lawrence Erlbaum Associates, Mahwah, NJ.	background
 method:cliffs-delta	Romano J, Kromrey JD, Coraggio J, Skowronek J (2006). “Appropriate statistics for ordinal level data: should we really be using t-test and Cohen's d for evaluating group differences on the NSSE and other surveys?” Paper presented at the annual meeting of the Florida Association of Institutional Research, Cocoa Beach, FL.	background
 method:clopper-pearson-interval	Clopper CJ, Pearson ES (1934). “The use of confidence or fiducial limits illustrated in the case of the binomial.” _Biometrika_, *26*(4), 404-413. doi:10.1093/biomet/26.4.404
+method:cluster-design-effect	Donner A, Klar N (2002). “Issues in the meta-analysis of cluster randomized trials.” _Statistics in Medicine_, *21*(19), 2971-2980. doi:10.1002/sim.1301
+method:cluster-robust-se	Liang KY, Zeger SL (1986). “Longitudinal data analysis using generalized linear models.” _Biometrika_, *73*(1), 13-22. doi:10.1093/biomet/73.1.13
 method:cluster-stability	Hennig C (2007). “Cluster-wise assessment of cluster stability.” _Computational Statistics & Data Analysis_, *52*(1), 258-271. doi:10.1016/j.csda.2006.11.025
 method:cluster-stability	Hennig C (2008). “Dissolution point and isolation robustness: robustness criteria for general cluster analysis methods.” _Journal of Multivariate Analysis_, *99*(6), 1154-1176. doi:10.1016/j.jmva.2007.07.002
 method:cochran-armitage	Armitage P (1955). “Tests for linear trends in proportions and frequencies.” _Biometrics_, *11*(3), 375-386. doi:10.2307/3001775
@@ -150,12 +172,16 @@ method:complete-linkage	Sørensen T (1948). “A method of establishing groups o
 method:composite-reliability	Jöreskog KG (1971). “Statistical analysis of sets of congeneric tests.” _Psychometrika_, *36*(2), 109-133. doi:10.1007/BF02291393
 method:composite-reliability	Raykov T (1997). “Estimation of composite reliability for congeneric measures.” _Applied Psychological Measurement_, *21*(2), 173-184. doi:10.1177/01466216970212006
 method:concordance	Harrell FE, Califf RM, Pryor DB, Lee KL, Rosati RA (1982). “Evaluating the yield of medical tests.” _JAMA_, *247*(18), 2543-2546. doi:10.1001/jama.1982.03320430047030
+method:consensus-clustering	Monti S, Tamayo P, Mesirov J, Golub T (2003). “Consensus clustering: a resampling-based method for class discovery and visualization of gene expression microarray data.” _Machine Learning_, *52*(1-2), 91-118. doi:10.1023/A:1023949509487
+method:contour-enhanced-funnel	Peters JL, Sutton AJ, Jones DR, Abrams KR, Rushton L (2008). “Contour-enhanced meta-analysis funnel plots help distinguish publication bias from other causes of asymmetry.” _Journal of Clinical Epidemiology_, *61*(10), 991-996. doi:10.1016/j.jclinepi.2007.11.010
 method:cooks-distance	Cook RD (1977). “Detection of influential observation in linear regression.” _Technometrics_, *19*(1), 15-18. doi:10.1080/00401706.1977.10489493
 method:cooks-distance	Hoaglin DC, Welsch RE (1978). “The hat matrix in regression and ANOVA.” _The American Statistician_, *32*(1), 17-22. doi:10.1080/00031305.1978.10479237
 method:cophenetic-correlation	Sokal RR, Rohlf FJ (1962). “The comparison of dendrograms by objective methods.” _Taxon_, *11*(2), 33-40. doi:10.2307/1217208
 method:corrected-item-total-correlation	Cureton EE (1966). “Corrected item-test correlations.” _Psychometrika_, *31*(1), 93-96. doi:10.1007/BF02289461
 method:correlation-ratio	Pearson K (1905). _Mathematical Contributions to the Theory of Evolution. XIV. On the General Theory of Skew Correlation and Non-linear Regression_. Drapers' Company Research Memoirs, Biometric Series II. Dulau, London.
 method:correlation-ratio	Kelley TL (1935). “An unbiased correlation ratio measure.” _Proceedings of the National Academy of Sciences_, *21*(9), 554-559. doi:10.1073/pnas.21.9.554
+method:correspondence-analysis	Hirschfeld HO (1935). “A connection between correlation and contingency.” _Mathematical Proceedings of the Cambridge Philosophical Society_, *31*(4), 520-524. doi:10.1017/S0305004100013517	background
+method:correspondence-analysis	Greenacre MJ (1984). _Theory and Applications of Correspondence Analysis_. Academic Press, London.
 method:corrgram	Murdoch DJ, Chow ED (1996). “A graphical display of large correlation matrices.” _The American Statistician_, *50*(2), 178-180. doi:10.1080/00031305.1996.10474371
 method:corrgram	Friendly M (2002). “Corrgrams: exploratory displays for correlation matrices.” _The American Statistician_, *56*(4), 316-324. doi:10.1198/000313002533
 method:cousineau-morey-interval	Cousineau D (2005). “Confidence intervals in within-subject designs: a simpler solution to Loftus and Masson's method.” _Tutorials in Quantitative Methods for Psychology_, *1*(1), 42-45. doi:10.20982/tqmp.01.1.p042
@@ -166,6 +192,9 @@ method:cox-regression	Cox DR (1975). “Partial likelihood.” _Biometrika_, *62
 method:cox-regression	Andersen PK, Gill RD (1982). “Cox's regression model for counting processes: a large sample study.” _The Annals of Statistics_, *10*(4), 1100-1120. doi:10.1214/aos/1176345976	background
 method:cox-zph	Schoenfeld D (1982). “Partial residuals for the proportional hazards regression model.” _Biometrika_, *69*(1), 239-241. doi:10.1093/biomet/69.1.239
 method:cox-zph	Grambsch PM, Therneau TM (1994). “Proportional hazards tests and diagnostics based on weighted residuals.” _Biometrika_, *81*(3), 515-526. doi:10.1093/biomet/81.3.515
+method:cr2-satterthwaite	Tipton E (2015). “Small sample adjustments for robust variance estimation with meta-regression.” _Psychological Methods_, *20*(3), 375-393. doi:10.1037/met0000011
+method:cr2-satterthwaite	Pustejovsky JE, Tipton E (2018). “Small-sample methods for cluster-robust variance estimation and hypothesis testing in fixed effects models.” _Journal of Business & Economic Statistics_, *36*(4), 672-683. doi:10.1080/07350015.2016.1247004	background
+method:cr2-satterthwaite	Bell RM, McCaffrey DF (2002). “Bias reduction in standard errors for linear regression with multi-stage samples.” _Survey Methodology_, *28*(2), 169-181. <https://www150.statcan.gc.ca/n1/en/catalogue/12-001-X20020029058>	background
 method:cramer-von-mises	Cramér H (1928). “On the composition of elementary errors.” _Scandinavian Actuarial Journal_, *1928*(1), 13-74. doi:10.1080/03461238.1928.10416862
 method:cramer-von-mises	von Mises RE (1928). _Wahrscheinlichkeit, Statistik und Wahrheit_. Julius Springer, Vienna.
 method:cramer-von-mises	Stephens MA (1970). “Use of the Kolmogorov-Smirnov, Cramér-von Mises and related statistics without extensive tables.” _Journal of the Royal Statistical Society. Series B (Methodological)_, *32*(1), 115-122. doi:10.1111/j.2517-6161.1970.tb00821.x
@@ -202,6 +231,7 @@ method:distance-correlation	Székely GJ, Rizzo ML (2009). “Brownian distance c
 method:distance-correlation	Székely GJ, Rizzo ML (2013). “The distance correlation t-test of independence in high dimension.” _Journal of Multivariate Analysis_, *117*, 193-213. doi:10.1016/j.jmva.2013.02.012
 method:dkw-inequality	Dvoretzky A, Kiefer J, Wolfowitz J (1956). “Asymptotic minimax character of the sample distribution function and of the classical multinomial estimator.” _The Annals of Mathematical Statistics_, *27*(3), 642-669. doi:10.1214/aoms/1177728174
 method:dkw-inequality	Massart P (1990). “The tight constant in the Dvoretzky-Kiefer-Wolfowitz inequality.” _The Annals of Probability_, *18*(3), 1269-1283. doi:10.1214/aop/1176990746
+method:double-mean-centering	Lin GC, Wen Z, Marsh HW, Lin HS (2010). “Structural equation models of latent interactions: clarification of orthogonalizing and double-mean-centering strategies.” _Structural Equation Modeling_, *17*(3), 374-391. doi:10.1080/10705511.2010.488999
 method:duda-hart	Duda RO, Hart PE (1973). _Pattern Classification and Scene Analysis_. John Wiley & Sons, New York.
 method:dunn-index	Dunn JC (1974). “Well-separated clusters and optimal fuzzy partitions.” _Journal of Cybernetics_, *4*(1), 95-104. doi:10.1080/01969727408546059
 method:dunn-test	Dunn OJ (1964). “Multiple comparisons using rank sums.” _Technometrics_, *6*(3), 241-252. doi:10.1080/00401706.1964.10490181
@@ -211,18 +241,27 @@ method:durbin-watson	Durbin J, Watson GS (1950). “Testing for serial correlati
 method:durbin-watson	Durbin J, Watson GS (1951). “Testing for serial correlation in least squares regression. II.” _Biometrika_, *38*(1-2), 159-178. doi:10.2307/2332325
 method:eap	Bock RD, Mislevy RJ (1982). “Adaptive EAP estimation of ability in a microcomputer environment.” _Applied Psychological Measurement_, *6*(4), 431-444. doi:10.1177/014662168200600405
 method:eap-sum	Thissen D, Pommerich M, Billeaud K, Williams VSL (1995). “Item response theory for scores on tests including polytomous items with ordered responses.” _Applied Psychological Measurement_, *19*(1), 39-49. doi:10.1177/014662169501900105
+method:ebic-glasso	Foygel R, Drton M (2010). “Extended Bayesian information criteria for Gaussian graphical models.” In _Advances in Neural Information Processing Systems 23_, 604-612. Curran Associates, Red Hook, NY.
 method:efa-benchmarks	Comrey AL, Lee HB (1992). _A First Course in Factor Analysis_, 2nd edition. Lawrence Erlbaum Associates, Hillsdale, NJ.
 method:efa-benchmarks	Field A (2018). _Discovering Statistics Using IBM SPSS Statistics_, 5th edition. Sage, London.
+method:effect-decomposition	Alwin DF, Hauser RM (1975). “The decomposition of effects in path analysis.” _American Sociological Review_, *40*(1), 37-47. doi:10.2307/2094445
+method:effect-decomposition	Bollen KA (1987). “Total, direct, and indirect effects in structural equation models.” _Sociological Methodology_, *17*, 37-69. doi:10.2307/271028
 method:efron-ties	Efron B (1977). “The efficiency of Cox's likelihood function for censored data.” _Journal of the American Statistical Association_, *72*(359), 557-565. doi:10.1080/01621459.1977.10480613
+method:egger-sample-size	Pustejovsky JE, Rodgers MA (2019). “Testing for funnel plot asymmetry of standardized mean differences.” _Research Synthesis Methods_, *10*(1), 57-71. doi:10.1002/jrsm.1332
+method:egger-sandwich	Rodgers MA, Pustejovsky JE (2021). “Evaluating meta-analytic methods to detect selective reporting in the presence of dependent effect sizes.” _Psychological Methods_, *26*(2), 141-160. doi:10.1037/met0000300
+method:eggers-regression	Egger M, Davey Smith G, Schneider M, Minder C (1997). “Bias in meta-analysis detected by a simple, graphical test.” _BMJ_, *315*(7109), 629-634. doi:10.1136/bmj.315.7109.629
+method:eggers-regression	Sterne JAC, Egger M (2005). “Regression methods to detect publication and other bias in meta-analysis.” In Rothstein HR, Sutton AJ, Borenstein M (eds.), _Publication Bias in Meta-Analysis: Prevention, Assessment and Adjustments_, 99-110. Wiley, Chichester.
 method:elastic-net	Zou H, Hastie T (2005). “Regularization and variable selection via the elastic net.” _Journal of the Royal Statistical Society: Series B (Statistical Methodology)_, *67*(2), 301-320. doi:10.1111/j.1467-9868.2005.00503.x
 method:elbow-method	Thorndike RL (1953). “Who belongs in the family?” _Psychometrika_, *18*(4), 267-276. doi:10.1007/BF02289263
-method:elbow-method	Satopää V, Albrecht J, Irwin D, Raghavan B (2011). “Finding a ‘kneedle’ in a haystack: detecting knee points in system behavior.” In _2011 31st International Conference on Distributed Computing Systems Workshops_, 166-171. IEEE, Piscataway. doi:10.1109/ICDCSW.2011.20	background
 method:empirical-kaiser-criterion	Braeken J, van Assen MALM (2017). “An empirical Kaiser criterion.” _Psychological Methods_, *22*(3), 450-466. doi:10.1037/met0000074
 method:energy-test	Székely GJ, Rizzo ML (2004). “Testing for equal distributions in high dimension.” _InterStat_, November (5).
+method:epc-interest	Oberski DL (2014). “Evaluating sensitivity of parameters of interest to measurement invariance in latent variable models.” _Political Analysis_, *22*(1), 45-60. doi:10.1093/pan/mpt014
 method:estimated-marginal-means	Searle SR, Speed FM, Milliken GA (1980). “Population marginal means in the linear model: an alternative to least squares means.” _The American Statistician_, *34*(4), 216-221. doi:10.1080/00031305.1980.10483031
 method:ets	Hyndman RJ, Koehler AB, Snyder RD, Grose S (2002). “A state space framework for automatic forecasting using exponential smoothing methods.” _International Journal of Forecasting_, *18*(3), 439-454. doi:10.1016/S0169-2070(01)00110-8
 method:ets	Hyndman RJ, Koehler AB, Ord JK, Snyder RD (2008). _Forecasting with Exponential Smoothing: The State Space Approach_. Springer, Berlin. doi:10.1007/978-3-540-71918-2
+method:evidence-accumulation	Fred ALN, Jain AK (2005). “Combining multiple clusterings using evidence accumulation.” _IEEE Transactions on Pattern Analysis and Machine Intelligence_, *27*(6), 835-850. doi:10.1109/TPAMI.2005.113
 method:exact-mantel-haenszel	Birch MW (1964). “The detection of partial association, I: the 2×2 case.” _Journal of the Royal Statistical Society. Series B (Methodological)_, *26*(2), 313-324.
+method:expected-influence	Robinaugh DJ, Millner AJ, McNally RJ (2016). “Identifying highly influential nodes in the complicated grief network.” _Journal of Abnormal Psychology_, *125*(6), 747-757. doi:10.1037/abn0000181
 method:expected-parameter-change	Saris WE, Satorra A, Sörbom D (1987). “The detection and correction of specification errors in structural equation models.” _Sociological Methodology_, *17*, 105-129. doi:10.2307/271030
 method:explanatory-measure	Wilcox RR, Tian TS (2011). “Measuring effect size: a robust heteroscedastic approach for two or more groups.” _Journal of Applied Statistics_, *38*(7), 1359-1368. doi:10.1080/02664763.2010.498507
 method:fabia	Hochreiter S, Bodenhofer U, Heusel M, Mayr A, Mitterecker A, Kasim A, Khamiakova T, Van Sanden S, Lin D, Talloen W, Bijnens L, Göhlmann HWH, Shkedy Z, Clevert D (2010). “FABIA: Factor Analysis for Bicluster Acquisition.” _Bioinformatics_, *26*(12), 1520-1527. doi:10.1093/bioinformatics/btq227
@@ -235,6 +274,9 @@ method:fisher-exact	Fisher RA (1922). “On the interpretation of χ² from cont
 method:fisher-exact	Fisher RA (1935). “The logic of inductive inference.” _Journal of the Royal Statistical Society_, *98*(1), 39-82. doi:10.2307/2342435
 method:fisher-g-test	Fisher RA (1929). “Tests of significance in harmonic analysis.” _Proceedings of the Royal Society of London. Series A_, *125*(796), 54-59. doi:10.1098/rspa.1929.0151
 method:fisher-z-transformation	Fisher RA (1921). “On the ‘probable error’ of a coefficient of correlation deduced from a small sample.” _Metron_, *1*(4), 3-32.
+method:five-number-skewness-test	Shi J, Luo D, Wan X, Liu Y, Liu J, Bian Z, Tong T (2023). “Detecting the skewness of data from the five-number summary and its application in meta-analysis.” _Statistical Methods in Medical Research_, *32*(7), 1338-1360. doi:10.1177/09622802231172043
+method:five-number-to-mean	Luo D, Wan X, Liu J, Tong T (2018). “Optimally estimating the sample mean from the sample size, median, mid-range, and/or mid-quartile range.” _Statistical Methods in Medical Research_, *27*(6), 1785-1805. doi:10.1177/0962280216669183
+method:five-number-to-sd	Shi J, Luo D, Weng H, Zeng X-T, Lin L, Chu H, Tong T (2020). “Optimally estimating the sample standard deviation from the five-number summary.” _Research Synthesis Methods_, *11*(5), 641-654. doi:10.1002/jrsm.1429
 method:fleiss-kappa	Fleiss JL (1971). “Measuring nominal scale agreement among many raters.” _Psychological Bulletin_, *76*(5), 378-382. doi:10.1037/h0031619
 method:fleiss-kappa	Conger AJ (1980). “Integration and generalization of kappas for multiple raters.” _Psychological Bulletin_, *88*(2), 322-328. doi:10.1037/0033-2909.88.2.322
 method:fleming-harrington	Fleming TR, Harrington DP (1984). “Nonparametric estimation of the survival distribution in censored data.” _Communications in Statistics - Theory and Methods_, *13*(20), 2469-2486. doi:10.1080/03610928408828837
@@ -247,9 +289,13 @@ method:freeman-halton	Freeman GH, Halton JH (1951). “Note on an exact treatmen
 method:friedman-test	Friedman M (1937). “The use of ranks to avoid the assumption of normality implicit in the analysis of variance.” _Journal of the American Statistical Association_, *32*(200), 675-701. doi:10.1080/01621459.1937.10503522
 method:full-information-maximum-likelihood	Arbuckle JL (1996). “Full information estimation in the presence of incomplete data.” In Marcoulides GA, Schumacker RE (eds.), _Advanced Structural Equation Modeling: Issues and Techniques_, 243-277. Lawrence Erlbaum Associates, Mahwah, NJ.
 method:full-information-maximum-likelihood	Enders CK, Bandalos DL (2001). “The relative performance of full information maximum likelihood estimation for missing data in structural equation models.” _Structural Equation Modeling: A Multidisciplinary Journal_, *8*(3), 430-457. doi:10.1207/S15328007SEM0803_5
+method:funnel-plot	Light RJ, Pillemer DB (1984). _Summing Up: The Science of Reviewing Research_. Harvard University Press, Cambridge, MA.
+method:funnel-plot	Sterne JAC, Egger M (2001). “Funnel plots for detecting bias in meta-analysis: guidelines on choice of axis.” _Journal of Clinical Epidemiology_, *54*(10), 1046-1055. doi:10.1016/S0895-4356(01)00377-8
+method:funnel-plot	Sterne JAC, Sutton AJ, Ioannidis JPA, Terrin N, Jones DR, Lau J, Carpenter J, Rücker G, Harbord RM, Schmid CH, Tetzlaff J, Deeks JJ, Peters J, Macaskill P, Schwarzer G, Duval S, Altman DG, Moher D, Higgins JPT (2011). “Recommendations for examining and interpreting funnel plot asymmetry in meta-analyses of randomised controlled trials.” _BMJ_, *343*, d4002. doi:10.1136/bmj.d4002	background
 method:g-rho	Harrington DP, Fleming TR (1982). “A class of rank test procedures for censored survival data.” _Biometrika_, *69*(3), 553-566. doi:10.1093/biomet/69.3.553
 method:games-howell	Games PA, Howell JF (1976). “Pairwise multiple comparison procedures with unequal n's and/or variances: a Monte Carlo study.” _Journal of Educational Statistics_, *1*(2), 113-125. doi:10.3102/10769986001002113
 method:gap-statistic	Tibshirani R, Walther G, Hastie T (2001). “Estimating the number of clusters in a data set via the gap statistic.” _Journal of the Royal Statistical Society: Series B (Statistical Methodology)_, *63*(2), 411-423. doi:10.1111/1467-9868.00293
+method:gaussian-graphical-model	Dempster AP (1972). “Covariance selection.” _Biometrics_, *28*(1), 157-175. doi:10.2307/2528966
 method:generalized-eta-squared	Bakeman R (2005). “Recommended effect size statistics for repeated measures designs.” _Behavior Research Methods_, *37*(3), 379-384. doi:10.3758/BF03192707
 method:generalized-rating-scale	Muraki E (1990). “Fitting a polytomous item response model to Likert-type data.” _Applied Psychological Measurement_, *14*(1), 59-71. doi:10.1177/014662169001400106
 method:geomin	Yates A (1987). _Multivariate Exploratory Data Analysis: A Perspective on Exploratory Factor Analysis_. State University of New York Press, Albany.
@@ -261,9 +307,11 @@ method:gls-factor-analysis	Jöreskog KG, Goldberger AS (1972). “Factor analysi
 method:gompertz	Gompertz B (1825). “On the nature of the function expressive of the law of human mortality, and on a new mode of determining the value of life contingencies.” _Philosophical Transactions of the Royal Society of London_, *115*, 513-583. doi:10.1098/rstl.1825.0026
 method:goodman-kruskal-gamma	Goodman LA, Kruskal WH (1954). “Measures of association for cross classifications.” _Journal of the American Statistical Association_, *49*(268), 732-764. doi:10.1080/01621459.1954.10501231
 method:goodman-kruskal-gamma	Goodman LA, Kruskal WH (1963). “Measures of association for cross classifications III: approximate sampling theory.” _Journal of the American Statistical Association_, *58*(302), 310-364. doi:10.1080/01621459.1963.10500850
+method:gower	Gower JC (1971). “A general coefficient of similarity and some of its multivariate properties.” _Biometrics_, *27*(4), 857-871. doi:10.2307/2528823
 method:gpcm	Masters GN (1982). “A Rasch model for partial credit scoring.” _Psychometrika_, *47*(2), 149-174. doi:10.1007/BF02296272
 method:gpcm	Muraki E (1992). “A generalized partial credit model: application of an EM algorithm.” _Applied Psychological Measurement_, *16*(2), 159-176. doi:10.1177/014662169201600206
 method:graded-response	Samejima F (1969). “Estimation of latent ability using a response pattern of graded scores.” _Psychometrika_, *34*(S1), 1-97. doi:10.1007/BF03372160
+method:graphical-lasso	Friedman J, Hastie T, Tibshirani R (2008). “Sparse inverse covariance estimation with the graphical lasso.” _Biostatistics_, *9*(3), 432-441. doi:10.1093/biostatistics/kxm045
 method:gray-test	Gray RJ (1988). “A class of K-sample tests for comparing the cumulative incidence of a competing risk.” _The Annals of Statistics_, *16*(3), 1141-1154. doi:10.1214/aos/1176350951
 method:greatest-lower-bound	Bentler PM (1972). “A lower-bound method for the dimension-free measurement of internal consistency.” _Social Science Research_, *1*(4), 343-357. doi:10.1016/0049-089X(72)90082-8
 method:greatest-lower-bound	Ten Berge JMF, Sočan G (2004). “The greatest lower bound to the reliability of a test and the hypothesis of unidimensionality.” _Psychometrika_, *69*(4), 613-625. doi:10.1007/BF02289858
@@ -277,6 +325,7 @@ method:hand-till	Hand DJ, Till RJ (2001). “A simple generalisation of the area
 method:hartigan-index	Hartigan JA (1975). _Clustering Algorithms_. John Wiley & Sons, New York.
 method:hartigan-wong	Hartigan JA, Wong MA (1979). “Algorithm AS 136: A K-means clustering algorithm.” _Journal of the Royal Statistical Society. Series C (Applied Statistics)_, *28*(1), 100-108. doi:10.2307/2346830
 method:hc3	White H (1980). “A heteroskedasticity-consistent covariance matrix estimator and a direct test for heteroskedasticity.” _Econometrica_, *48*(4), 817-838. doi:10.2307/1912934	background
+method:hc3	White H (1982). “Maximum likelihood estimation of misspecified models.” _Econometrica_, *50*(1), 1-25. doi:10.2307/1912526	background
 method:hc3	MacKinnon JG, White H (1985). “Some heteroskedasticity-consistent covariance matrix estimators with improved finite sample properties.” _Journal of Econometrics_, *29*(3), 305-325. doi:10.1016/0304-4076(85)90158-7
 method:hedges-g	Hedges LV (1981). “Distribution theory for Glass's estimator of effect size and related estimators.” _Journal of Educational Statistics_, *6*(2), 107-128. doi:10.3102/10769986006002107
 method:hierarchical-edge-bundling	Holten D (2006). “Hierarchical edge bundles: visualization of adjacency relations in hierarchical data.” _IEEE Transactions on Visualization and Computer Graphics_, *12*(5), 741-748. doi:10.1109/TVCG.2006.147
@@ -297,10 +346,15 @@ method:hotelling-lawley-trace	Lawley DN (1938). “A generalization of Fisher's 
 method:hotelling-lawley-trace	Hotelling H (1951). “A generalized T test and measure of multivariate dispersion.” In _Proceedings of the Second Berkeley Symposium on Mathematical Statistics and Probability_, 23-41. University of California Press, Berkeley.
 method:htmt	Henseler J, Ringle CM, Sarstedt M (2015). “A new criterion for assessing discriminant validity in variance-based structural equation modeling.” _Journal of the Academy of Marketing Science_, *43*(1), 115-135. doi:10.1007/s11747-014-0403-8	background
 method:htmt	Roemer E, Schuberth F, Henseler J (2021). “HTMT2 – an improved criterion for assessing discriminant validity in structural equation modeling.” _Industrial Management & Data Systems_, *121*(12), 2637-2650. doi:10.1108/IMDS-02-2021-0082
+method:htz-wald-test	Zhang JT (2012). “An approximate Hotelling T²-test for heteroscedastic one-way MANOVA.” _Open Journal of Statistics_, *2*(1), 1-11. doi:10.4236/ojs.2012.21001	background
+method:htz-wald-test	Zhang JT (2013). “Tests of linear hypotheses in the ANOVA under heteroscedasticity.” _International Journal of Advanced Statistics and Probability_, *1*(2), 9-24. doi:10.14419/ijasp.v1i2.908	background
+method:htz-wald-test	Tipton E, Pustejovsky JE (2015). “Small-sample adjustments for tests of moderators and model fit using robust variance estimation in meta-regression.” _Journal of Educational and Behavioral Statistics_, *40*(6), 604-634. doi:10.3102/1076998615606099
 method:hull	Ceulemans E, Kiers HAL (2006). “Selecting among three-mode principal component models of different types and complexities: a numerical convex hull based method.” _British Journal of Mathematical and Statistical Psychology_, *59*(1), 133-150. doi:10.1348/000711005X64817
 method:hull	Lorenzo-Seva U, Timmerman ME, Kiers HAL (2011). “The Hull method for selecting the number of common factors.” _Multivariate Behavioral Research_, *46*(2), 340-364. doi:10.1080/00273171.2011.564527
 method:hurdle-model	Mullahy J (1986). “Specification and testing of some modified count data models.” _Journal of Econometrics_, *33*(3), 341-365. doi:10.1016/0304-4076(86)90002-3
 method:huynh-feldt	Huynh H, Feldt LS (1976). “Estimation of the Box correction for degrees of freedom from sample data in randomized block and split-plot designs.” _Journal of Educational Statistics_, *1*(1), 69-82. doi:10.2307/1164736
+method:i-squared	Higgins JPT, Thompson SG (2002). “Quantifying heterogeneity in a meta-analysis.” _Statistics in Medicine_, *21*(11), 1539-1558. doi:10.1002/sim.1186
+method:i-squared	Higgins JPT, Thompson SG, Deeks JJ, Altman DG (2003). “Measuring inconsistency in meta-analyses.” _BMJ_, *327*(7414), 557-560. doi:10.1136/bmj.327.7414.557
 method:icc	Shrout PE, Fleiss JL (1979). “Intraclass correlations: uses in assessing rater reliability.” _Psychological Bulletin_, *86*(2), 420-428. doi:10.1037/0033-2909.86.2.420
 method:icc	McGraw KO, Wong SP (1996). “Forming inferences about some intraclass correlation coefficients.” _Psychological Methods_, *1*(1), 30-46. doi:10.1037/1082-989X.1.1.30
 method:icc	Koo TK, Li MY (2016). “A guideline of selecting and reporting intraclass correlation coefficients for reliability research.” _Journal of Chiropractic Medicine_, *15*(2), 155-163. doi:10.1016/j.jcm.2016.02.012
@@ -315,6 +369,7 @@ method:interval-censored-cox	Pan W (1999). “Extending the iterative convex min
 method:invariant-item-ordering	Sijtsma K, Junker BW (1996). “A survey of theory and methods of invariant item ordering.” _British Journal of Mathematical and Statistical Psychology_, *49*(1), 79-105. doi:10.1111/j.2044-8317.1996.tb01076.x
 method:invariant-item-ordering	Ligtvoet R, Van der Ark LA, Te Marvelde JM, Sijtsma K (2010). “Investigating an invariant item ordering for polytomously scored items.” _Educational and Psychological Measurement_, *70*(4), 578-595. doi:10.1177/0013164409355697
 method:invariant-item-ordering	Ligtvoet R, Van der Ark LA, Bergsma WP, Sijtsma K (2011). “Polytomous latent scales for the investigation of the ordering of items.” _Psychometrika_, *76*(2), 200-216. doi:10.1007/s11336-010-9199-8
+method:irt-discrimination-bands	Baker FB (2001). _The Basics of Item Response Theory_, 2nd edition. ERIC Clearinghouse on Assessment and Evaluation, College Park, MD.
 method:irt-true-score-equating	Kolen MJ, Brennan RL (2014). _Test Equating, Scaling, and Linking: Methods and Practices_, 3rd edition. Springer, New York. doi:10.1007/978-1-4939-0317-7
 method:isotonic-regression	Barlow RE, Bartholomew DJ, Bremner JM, Brunk HD (1972). _Statistical Inference Under Order Restrictions: The Theory and Application of Isotonic Regression_. Wiley, London.
 method:jaccard	Jaccard P (1912). “The distribution of the flora in the alpine zone.” _New Phytologist_, *11*(2), 37-50. doi:10.1111/j.1469-8137.1912.tb05611.x
@@ -338,6 +393,7 @@ method:kendall-tau	Brown MB, Benedetti JK (1977). “Sampling behavior of tests 
 method:kendall-tau-c	Stuart A (1953). “The estimation and comparison of strengths of association in contingency tables.” _Biometrika_, *40*(1-2), 105-110. doi:10.2307/2333101
 method:kendall-w	Kendall MG, Babington Smith B (1939). “The problem of m rankings.” _The Annals of Mathematical Statistics_, *10*(3), 275-287. doi:10.1214/aoms/1177732186
 method:kendall-w	Kendall MG (1948). _Rank Correlation Methods_. Charles Griffin & Company, London.
+method:kendall-w-benchmarks	Schmidt RC (1997). “Managing Delphi surveys using nonparametric statistical techniques.” _Decision Sciences_, *28*(3), 763-774. doi:10.1111/j.1540-5915.1997.tb01330.x
 method:kenward-roger	Kenward MG, Roger JH (1997). “Small sample inference for fixed effects from restricted maximum likelihood.” _Biometrics_, *53*(3), 983-997. doi:10.2307/2533558
 method:kernel-density-estimation	Rosenblatt M (1956). “Remarks on some nonparametric estimates of a density function.” _The Annals of Mathematical Statistics_, *27*(3), 832-837. doi:10.1214/aoms/1177728190
 method:kernel-density-estimation	Parzen E (1962). “On estimation of a probability density function and mode.” _The Annals of Mathematical Statistics_, *33*(3), 1065-1076. doi:10.1214/aoms/1177704472
@@ -345,6 +401,9 @@ method:kmo	Kaiser HF (1970). “A second generation little jiffy.” _Psychometr
 method:kmo	Kaiser HF (1974). “An index of factorial simplicity.” _Psychometrika_, *39*(1), 31-36. doi:10.1007/BF02291575
 method:kmo	Kaiser HF, Rice J (1974). “Little Jiffy, Mark IV.” _Educational and Psychological Measurement_, *34*(1), 111-117. doi:10.1177/001316447403400115
 method:kmo	Dziuban CD, Shirkey EC (1974). “When is a correlation matrix appropriate for factor analysis? Some decision rules.” _Psychological Bulletin_, *81*(6), 358-361. doi:10.1037/h0036316	background
+method:knapp-hartung	Hartung J, Knapp G (2001). “On tests of the overall treatment effect in meta-analysis with normally distributed responses.” _Statistics in Medicine_, *20*(12), 1771-1782. doi:10.1002/sim.791
+method:knapp-hartung	Knapp G, Hartung J (2003). “Improved tests for a random effects meta-regression with a single covariate.” _Statistics in Medicine_, *22*(17), 2693-2710. doi:10.1002/sim.1482
+method:koenker-machado-r1	Koenker R, Machado JAF (1999). “Goodness of fit and related inference processes for quantile regression.” _Journal of the American Statistical Association_, *94*(448), 1296-1310. doi:10.1080/01621459.1999.10473882
 method:kolmogorov-smirnov	Kolmogorov AN (1933). “Sulla determinazione empirica di una legge di distribuzione.” _Giornale dell'Istituto Italiano degli Attuari_, *4*, 83-91.	background
 method:kolmogorov-smirnov	Smirnov NV (1939). “On the estimation of the discrepancy between empirical curves of distribution for two independent samples.” _Bulletin de l'Université de Moscou, Série Internationale (Mathématiques)_, *2*(2), 3-14.
 method:kpss	Kwiatkowski D, Phillips PCB, Schmidt P, Shin Y (1992). “Testing the null hypothesis of stationarity against the alternative of a unit root: How sure are we that economic time series have a unit root?” _Journal of Econometrics_, *54*(1-3), 159-178. doi:10.1016/0304-4076(92)90104-Y
@@ -371,7 +430,10 @@ method:ljung-box	Box GEP, Pierce DA (1970). “Distribution of residual autocorr
 method:ljung-box	Ljung GM, Box GEP (1978). “On a measure of lack of fit in time series models.” _Biometrika_, *65*(2), 297-303. doi:10.1093/biomet/65.2.297
 method:lloyd-forgy	Forgy EW (1965). “Cluster analysis of multivariate data: efficiency versus interpretability of classifications.” _Biometrics_, *21*(3), 768-769.
 method:lloyd-forgy	Lloyd SP (1982). “Least squares quantization in PCM.” _IEEE Transactions on Information Theory_, *28*(2), 129-137. doi:10.1109/TIT.1982.1056489
+method:log-linear-correction	Hautus MJ (1995). “Corrections for extreme proportions and their biasing effects on estimated values of d′.” _Behavior Research Methods, Instruments, & Computers_, *27*(1), 46-51. doi:10.3758/BF03203619
 method:log-rank	Mantel N (1966). “Evaluation of survival data and two new rank order statistics arising in its consideration.” _Cancer Chemotherapy Reports_, *50*(3), 163-170.
+method:log-response-ratio	Hedges LV, Gurevitch J, Curtis PS (1999). “The meta-analysis of response ratios in experimental ecology.” _Ecology_, *80*(4), 1150-1156. doi:10.1890/0012-9658(1999)080[1150:TMAORR]2.0.CO;2
+method:log-response-ratio-correlated	Lajeunesse MJ (2011). “On the meta-analysis of response ratios for studies with correlated and multi-group designs.” _Ecology_, *92*(11), 2049-2055. doi:10.1890/11-0423.1
 method:logistic-regression	Berkson J (1944). “Application of the logistic function to bio-assay.” _Journal of the American Statistical Association_, *39*(227), 357-365. doi:10.2307/2280041
 method:logistic-regression	Cox DR (1958). “The regression analysis of binary sequences.” _Journal of the Royal Statistical Society: Series B (Methodological)_, *20*(2), 215-232. doi:10.1111/j.2517-6161.1958.tb00292.x
 method:lowess	Cleveland WS (1979). “Robust locally weighted regression and smoothing scatterplots.” _Journal of the American Statistical Association_, *74*(368), 829-836. doi:10.1080/01621459.1979.10481038
@@ -403,6 +465,14 @@ method:mean-variance-adjusted-test	Asparouhov T, Muthén B (2010). “Simple sec
 method:measurement-invariance	Meredith W (1993). “Measurement invariance, factor analysis and factorial invariance.” _Psychometrika_, *58*(4), 525-543. doi:10.1007/BF02294825
 method:measurement-invariance	Vandenberg RJ, Lance CE (2000). “A review and synthesis of the measurement invariance literature: suggestions, practices, and recommendations for organizational research.” _Organizational Research Methods_, *3*(1), 4-70. doi:10.1177/109442810031002	background
 method:median-ci	Thompson WR (1936). “On confidence ranges for the median and other expectation distributions for populations of unknown distribution form.” _The Annals of Mathematical Statistics_, *7*(3), 122-128. doi:10.1214/aoms/1177732502
+method:meta-influence-diagnostics	Viechtbauer W, Cheung MWL (2010). “Outlier and influence diagnostics for meta-analysis.” _Research Synthesis Methods_, *1*(2), 112-125. doi:10.1002/jrsm.11
+method:meta-permutation-test	Higgins JPT, Thompson SG (2004). “Controlling the risk of spurious findings from meta-regression.” _Statistics in Medicine_, *23*(11), 1663-1682. doi:10.1002/sim.1752
+method:meta-prediction-interval	Higgins JPT, Thompson SG, Spiegelhalter DJ (2009). “A re-evaluation of random-effects meta-analysis.” _Journal of the Royal Statistical Society: Series A (Statistics in Society)_, *172*(1), 137-159. doi:10.1111/j.1467-985X.2008.00552.x
+method:meta-prediction-interval	Riley RD, Higgins JPT, Deeks JJ (2011). “Interpretation of random effects meta-analyses.” _BMJ_, *342*, d549. doi:10.1136/bmj.d549
+method:meta-regression	Berkey CS, Hoaglin DC, Mosteller F, Colditz GA (1995). “A random-effects regression model for meta-analysis.” _Statistics in Medicine_, *14*(4), 395-411. doi:10.1002/sim.4780140406
+method:meta-regression	Thompson SG, Higgins JPT (2002). “How should meta-regression analyses be undertaken and interpreted?” _Statistics in Medicine_, *21*(11), 1559-1573. doi:10.1002/sim.1187
+method:meta-regression-r2	Raudenbush SW (2009). “Analyzing effect sizes: Random effects models.” In Cooper H, Hedges LV, Valentine JC (eds.), _The Handbook of Research Synthesis and Meta-Analysis_, 2nd edition, 295-315. Russell Sage Foundation, New York.
+method:meta-regression-r2	López-López JA, Marín-Martínez F, Sánchez-Meca J, Van den Noortgate W, Viechtbauer W (2014). “Estimation of the predictive power of the model in mixed-effects meta-regression: A simulation study.” _British Journal of Mathematical and Statistical Psychology_, *67*(1), 30-48. doi:10.1111/bmsp.12002	background
 method:mhrm	Cai L (2010). “High-dimensional exploratory item factor analysis by a Metropolis-Hastings Robbins-Monro algorithm.” _Psychometrika_, *75*(1), 33-57. doi:10.1007/s11336-009-9136-x
 method:mhrm	Cai L (2010). “Metropolis-Hastings Robbins-Monro algorithm for confirmatory item factor analysis.” _Journal of Educational and Behavioral Statistics_, *35*(3), 307-335. doi:10.3102/1076998609353115
 method:miller-madow-correction	Miller GA (1955). “Note on the bias of information estimates.” In Quastler H (ed.), _Information Theory in Psychology: Problems and Methods_, 95-100. Free Press, Glencoe, IL.
@@ -415,6 +485,9 @@ method:minimum-rank-factor-analysis	Shapiro A, Ten Berge JMF (2002). “Statisti
 method:minres	Harman HH, Jones WH (1966). “Factor analysis by minimizing residuals (minres).” _Psychometrika_, *31*(3), 351-368. doi:10.1007/BF02289468
 method:mixed-anova	Yates F (1935). “Complex experiments.” _Supplement to the Journal of the Royal Statistical Society_, *2*(2), 181-247. doi:10.2307/2983638
 method:mle-scoring	Lord FM (1983). “Unbiased estimators of ability parameters, of their variance, and of their parallel-forms reliability.” _Psychometrika_, *48*(2), 233-245. doi:10.1007/BF02294018
+method:mm-estimation	Yohai VJ (1987). “High breakdown-point and high efficiency robust estimates for regression.” _The Annals of Statistics_, *15*(2), 642-656. doi:10.1214/aos/1176350366
+method:mm-estimation	Rousseeuw P, Yohai V (1984). “Robust regression by means of S-estimators.” In Franke J, Härdle W, Martin D (eds.), _Robust and Nonlinear Time Series Analysis_, 256-272. Springer, New York. doi:10.1007/978-1-4615-7821-5_15
+method:mm-estimation	Beaton AE, Tukey JW (1974). “The fitting of power series, meaning polynomials, illustrated on band-spectroscopic data.” _Technometrics_, *16*(2), 147-185. doi:10.1080/00401706.1974.10489171	background
 method:mml-em	Dempster AP, Laird NM, Rubin DB (1977). “Maximum likelihood from incomplete data via the EM algorithm.” _Journal of the Royal Statistical Society. Series B (Methodological)_, *39*(1), 1-22. doi:10.1111/j.2517-6161.1977.tb01600.x
 method:mml-em	Bock RD, Aitkin M (1981). “Marginal maximum likelihood estimation of item parameters: application of an EM algorithm.” _Psychometrika_, *46*(4), 443-459. doi:10.1007/BF02293801
 method:model-averaging	Buckland ST, Burnham KP, Augustin NH (1997). “Model selection: an integral part of inference.” _Biometrics_, *53*(2), 603-618. doi:10.2307/2533961
@@ -439,7 +512,10 @@ method:multi-sample-splitting	Meinshausen N, Meier L, Bühlmann P (2009). “p-V
 method:multidimensional-irt	Reckase MD (1985). “The difficulty of test items that measure more than one ability.” _Applied Psychological Measurement_, *9*(4), 401-412. doi:10.1177/014662168500900409
 method:multidimensional-irt	Bock RD, Gibbons R, Muraki E (1988). “Full-information item factor analysis.” _Applied Psychological Measurement_, *12*(3), 261-280. doi:10.1177/014662168801200305
 method:multidimensional-irt	Reckase MD (2009). _Multidimensional Item Response Theory_. Springer, New York. doi:10.1007/978-0-387-89976-3
+method:multilevel-i-squared	Cheung MWL (2014). “Modeling dependent effect sizes with three-level meta-analyses: A structural equation modeling approach.” _Psychological Methods_, *19*(2), 211-229. doi:10.1037/a0032968
 method:multinomial-logistic-regression	Theil H (1969). “A multinomial extension of the linear logit model.” _International Economic Review_, *10*(3), 251-259. doi:10.2307/2525642
+method:multiple-correspondence-analysis	Greenacre MJ (1991). “Interpreting multiple correspondence analysis.” _Applied Stochastic Models and Data Analysis_, *7*(2), 195-210. doi:10.1002/asm.3150070208
+method:multiple-correspondence-analysis	Greenacre MJ (1993). “Correspondence analysis of multivariate categorical data by weighted least-squares.” _Biometrika_, *80*(1), 111-124. doi:10.1093/biomet/80.1.111
 method:multivariate-t-adjustment	Hothorn T, Bretz F, Westfall P (2008). “Simultaneous inference in general parametric models.” _Biometrical Journal_, *50*(3), 346-363. doi:10.1002/bimj.200810425
 method:mutual-information	Ross BC (2014). “Mutual information between discrete and continuous data sets.” _PLoS ONE_, *9*(2), e87357. doi:10.1371/journal.pone.0087357
 method:nagelkerke-r2	Nagelkerke NJD (1991). “A note on a general definition of the coefficient of determination.” _Biometrika_, *78*(3), 691-692. doi:10.1093/biomet/78.3.691
@@ -451,6 +527,8 @@ method:nelson-aalen	Aalen O (1978). “Nonparametric inference for a family of c
 method:nemenyi	Nemenyi PB (1963). _Distribution-free Multiple Comparisons_. Ph.D. thesis, Princeton University.
 method:newey-west	Newey WK, West KD (1987). “A simple, positive semi-definite, heteroskedasticity and autocorrelation consistent covariance matrix.” _Econometrica_, *55*(3), 703-708. doi:10.2307/1913610
 method:newey-west	Newey WK, West KD (1994). “Automatic lag selection in covariance matrix estimation.” _The Review of Economic Studies_, *61*(4), 631-653. doi:10.2307/2297912
+method:node-strength	Barrat A, Barthélemy M, Pastor-Satorras R, Vespignani A (2004). “The architecture of complex weighted networks.” _Proceedings of the National Academy of Sciences_, *101*(11), 3747-3752. doi:10.1073/pnas.0400087101
+method:node-strength	Opsahl T, Agneessens F, Skvoretz J (2010). “Node centrality in weighted networks: generalizing degree and shortest paths.” _Social Networks_, *32*(3), 245-251. doi:10.1016/j.socnet.2010.03.006	background
 method:nominal-response	Bock RD (1972). “Estimating item parameters and latent ability when responses are scored in two or more nominal categories.” _Psychometrika_, *37*(1), 29-51. doi:10.1007/BF02291411
 method:nominal-response	Thissen D, Cai L, Bock RD (2010). “The nominal categories item response model.” In Nering ML, Ostini R (eds.), _Handbook of Polytomous Item Response Theory Models_, 43-75. Routledge, New York.
 method:noncentrality-interval	Steiger JH, Fouladi RT (1997). “Noncentrality interval estimation and the evaluation of statistical models.” In Harlow LL, Mulaik SA, Steiger JH (eds.), _What If There Were No Significance Tests?_, 221-257. Lawrence Erlbaum Associates, Mahwah, NJ.
@@ -458,7 +536,12 @@ method:noncentrality-interval	Smithson M (2001). “Correct confidence intervals
 method:noncentrality-interval	Steiger JH (2004). “Beyond the F test: effect size confidence intervals and tests of close fit in the fixed and random effects ANOVA.” _Psychological Methods_, *9*(2), 164-182. doi:10.1037/1082-989X.9.2.164
 method:noncentrality-interval	Cumming G (2012). _Understanding The New Statistics: Effect Sizes, Confidence Intervals, and Meta-Analysis_. Routledge, New York.	background
 method:noninferiority	Blackwelder WC (1982). “‘Proving the null hypothesis’ in clinical trials.” _Controlled Clinical Trials_, *3*(4), 345-353. doi:10.1016/0197-2456(82)90024-1
+method:nonmetric-mds	Shepard RN (1962). “The analysis of proximities: multidimensional scaling with an unknown distance function. I.” _Psychometrika_, *27*(2), 125-140. doi:10.1007/BF02289630	background
+method:nonmetric-mds	Kruskal JB (1964). “Multidimensional scaling by optimizing goodness of fit to a nonmetric hypothesis.” _Psychometrika_, *29*(1), 1-27. doi:10.1007/BF02289565
+method:nonmetric-mds	Kruskal JB (1964). “Nonmetric multidimensional scaling: a numerical method.” _Psychometrika_, *29*(2), 115-129. doi:10.1007/BF02289694
 method:normalized-mutual-information	Kvålseth TO (1987). “Entropy and correlation: some comments.” _IEEE Transactions on Systems, Man, and Cybernetics_, *17*(3), 517-519. doi:10.1109/TSMC.1987.4309069
+method:number-needed-to-treat	Laupacis A, Sackett DL, Roberts RS (1988). “An assessment of clinically useful measures of the consequences of treatment.” _New England Journal of Medicine_, *318*(26), 1728-1733. doi:10.1056/NEJM198806303182605	background
+method:number-needed-to-treat	Kraemer HC, Kupfer DJ (2006). “Size of treatment effects and their importance to clinical research and practice.” _Biological Psychiatry_, *59*(11), 990-996. doi:10.1016/j.biopsych.2005.09.014
 method:oakes-information	Oakes D (1999). “Direct calculation of the information matrix via the EM algorithm.” _Journal of the Royal Statistical Society: Series B (Statistical Methodology)_, *61*(2), 479-482. doi:10.1111/1467-9868.00188
 method:oakes-information	Chalmers RP (2018). “Numerical approximation of the observed information matrix with Oakes' identity.” _British Journal of Mathematical and Statistical Psychology_, *71*(3), 415-436. doi:10.1111/bmsp.12127
 method:oblimax	Saunders DR (1961). “The rationale for an ‘oblimax’ method of transformation in factor analysis.” _Psychometrika_, *26*(3), 317-324. doi:10.1007/BF02289800
@@ -467,6 +550,8 @@ method:odds-ratio	Woolf B (1955). “On estimating the relation between blood gr
 method:odds-ratio	Haldane JBS (1956). “The estimation and significance of the logarithm of a ratio of frequencies.” _Annals of Human Genetics_, *20*(4), 309-311.	background
 method:odds-ratio	Anscombe FJ (1956). “On estimating binomial response relations.” _Biometrika_, *43*(3-4), 461-464. doi:10.1093/biomet/43.3-4.461	background
 method:odds-ratio	Chen H, Cohen P, Chen S (2010). “How big is a big odds ratio? Interpreting the magnitudes of odds ratios in epidemiological studies.” _Communications in Statistics - Simulation and Computation_, *39*(4), 860-864. doi:10.1080/03610911003650383	background
+method:odds-ratio-to-d	Hasselblad V, Hedges LV (1995). “Meta-analysis of screening and diagnostic tests.” _Psychological Bulletin_, *117*(1), 167-178. doi:10.1037/0033-2909.117.1.167
+method:odds-ratio-to-d	Chinn S (2000). “A simple method for converting an odds ratio to effect size for use in meta-analysis.” _Statistics in Medicine_, *19*(22), 3127-3131. doi:10.1002/1097-0258(20001130)19:22<3127::AID-SIM784>3.0.CO;2-M
 method:omega-squared	Hays WL (1963). _Statistics for Psychologists_. Holt, Rinehart & Winston, New York.
 method:one-se-rule	Breiman L, Friedman JH, Olshen RA, Stone CJ (1984). _Classification and Regression Trees_. Wadsworth, Belmont, CA.
 method:optimal-cutpoint-rules	Perkins NJ, Schisterman EF (2006). “The inconsistency of ‘optimal’ cutpoints obtained using two criteria based on the receiver operating characteristic curve.” _American Journal of Epidemiology_, *163*(7), 670-675. doi:10.1093/aje/kwj063
@@ -492,6 +577,13 @@ method:permutation-test	Phipson B, Smyth GK (2010). “Permutation p-values shou
 method:person-fit-zh	Drasgow F, Levine MV, Williams EA (1985). “Appropriateness measurement with polychotomous item response models and standardized indices.” _British Journal of Mathematical and Statistical Psychology_, *38*(1), 67-86. doi:10.1111/j.2044-8317.1985.tb00817.x
 method:person-fit-zh	Reise SP (1990). “A comparison of item- and person-fit methods of assessing model-data fit in IRT.” _Applied Psychological Measurement_, *14*(2), 127-137. doi:10.1177/014662169001400202
 method:person-separation	Fisher WP (1992). “Reliability, separation, strata statistics.” _Rasch Measurement Transactions_, *6*(3), 238.
+method:pet-peese	Stanley TD (2008). “Meta-regression methods for detecting and estimating empirical effects in the presence of publication selection.” _Oxford Bulletin of Economics and Statistics_, *70*(1), 103-127. doi:10.1111/j.1468-0084.2007.00487.x	background
+method:pet-peese	Stanley TD, Doucouliagos H (2014). “Meta-regression approximations to reduce publication selection bias.” _Research Synthesis Methods_, *5*(1), 60-78. doi:10.1002/jrsm.1095
+method:pet-peese	Stanley TD (2017). “Limitations of PET-PEESE and other meta-analysis methods.” _Social Psychological and Personality Science_, *8*(5), 581-591. doi:10.1177/1948550617693062	background
+method:pet-peese	Carter EC, Schönbrodt FD, Gervais WM, Hilgard J (2019). “Correcting for bias in psychology: a comparison of meta-analytic methods.” _Advances in Methods and Practices in Psychological Science_, *2*(2), 115-144. doi:10.1177/2515245919847196	background
+method:peters-test	Peters JL, Sutton AJ, Jones DR, Abrams KR, Rushton L (2006). “Comparison of two methods to detect publication bias in meta-analysis.” _JAMA_, *295*(6), 676-680. doi:10.1001/jama.295.6.676
+method:peters-test	Macaskill P, Walter SD, Irwig L (2001). “A comparison of methods to detect publication bias in meta-analysis.” _Statistics in Medicine_, *20*(4), 641-654. doi:10.1002/sim.698	background
+method:peto-odds-ratio	Yusuf S, Peto R, Lewis J, Collins R, Sleight P (1985). “Beta blockade during and after myocardial infarction: an overview of the randomized trials.” _Progress in Cardiovascular Diseases_, *27*(5), 335-371. doi:10.1016/S0033-0620(85)80003-7
 method:peto-peto	Peto R, Peto J (1972). “Asymptotically efficient rank invariant test procedures.” _Journal of the Royal Statistical Society. Series A (General)_, *135*(2), 185-207. doi:10.2307/2344317
 method:pgfi	Mulaik SA, James LR, Van Alstine J, Bennett N, Lind S, Stilwell CD (1989). “Evaluation of goodness-of-fit indices for structural equation models.” _Psychological Bulletin_, *105*(3), 430-445. doi:10.1037/0033-2909.105.3.430
 method:phi-coefficient	Yule GU (1912). “On the methods of measuring association between two attributes.” _Journal of the Royal Statistical Society_, *75*(6), 579-652. doi:10.2307/2340126
@@ -504,40 +596,54 @@ method:plaid	Lazzeroni L, Owen A (2002). “Plaid models for gene expression dat
 method:plaid	Turner H, Bailey T, Krzanowski W (2005). “Improved biclustering of microarray data demonstrated through systematic performance tests.” _Computational Statistics & Data Analysis_, *48*(2), 235-254. doi:10.1016/j.csda.2004.02.003
 method:platt-scaling	Platt J (1999). “Probabilistic outputs for support vector machines and comparisons to regularized likelihood methods.” In Smola AJ, Bartlett PJ, Schölkopf B, Schuurmans D (eds.), _Advances in Large Margin Classifiers_, 61-74. MIT Press, Cambridge, MA.
 method:pnfi	James LR, Mulaik SA, Brett JM (1982). _Causal Analysis: Assumptions, Models, and Data_. Sage, Beverly Hills, CA.
+method:podani-ordinal	Podani J (1999). “Extending Gower's general coefficient of similarity to ordinal characters.” _Taxon_, *48*(2), 331-340. doi:10.2307/1224438
 method:point-biserial-correlation	Tate RF (1954). “Correlation between a discrete and a continuous variable. Point-biserial correlation.” _The Annals of Mathematical Statistics_, *25*(3), 603-607. doi:10.1214/aoms/1177728730
 method:polychoric-correlation	Olsson U (1979). “Maximum likelihood estimation of the polychoric correlation coefficient.” _Psychometrika_, *44*(4), 443-460. doi:10.1007/BF02296207
 method:polyserial-correlation	Olsson U, Drasgow F, Dorans NJ (1982). “The polyserial correlation coefficient.” _Psychometrika_, *47*(3), 337-347. doi:10.1007/BF02294164
+method:pretest-posttest-control-d	Morris SB (2008). “Estimating effect sizes from pretest-posttest-control group designs.” _Organizational Research Methods_, *11*(2), 364-386. doi:10.1177/1094428106291059
+method:pretest-posttest-control-d	Morris SB, DeShon RP (2002). “Combining effect size estimates in meta-analysis with repeated measures and independent-groups designs.” _Psychological Methods_, *7*(1), 105-125. doi:10.1037/1082-989X.7.1.105	background
 method:principal-axis-factoring	Thurstone LL (1947). _Multiple-Factor Analysis: A Development and Expansion of The Vectors of Mind_. University of Chicago Press, Chicago.
 method:principal-axis-factoring	Guttman L (1956). “‘Best possible’ systematic estimates of communalities.” _Psychometrika_, *21*(3), 273-285. doi:10.1007/BF02289137
 method:principal-components	Pearson K (1901). “On lines and planes of closest fit to systems of points in space.” _The London, Edinburgh, and Dublin Philosophical Magazine and Journal of Science_, *2*(11), 559-572. doi:10.1080/14786440109462720
 method:principal-components	Hotelling H (1933). “Analysis of a complex of statistical variables into principal components.” _Journal of Educational Psychology_, *24*(6), 417-441. doi:10.1037/h0071325
+method:product-indicator	Kenny DA, Judd CM (1984). “Estimating the nonlinear and interactive effects of latent variables.” _Psychological Bulletin_, *96*(1), 201-210. doi:10.1037/0033-2909.96.1.201
+method:product-indicator	Jöreskog KG, Yang F (1996). “Nonlinear structural equation models: the Kenny-Judd model with interaction effects.” In Marcoulides GA, Schumacker RE (eds.), _Advanced Structural Equation Modeling: Issues and Techniques_, 57-88. Lawrence Erlbaum Associates, Mahwah, NJ.	background
 method:product-of-coefficients	Baron RM, Kenny DA (1986). “The moderator-mediator variable distinction in social psychological research: conceptual, strategic, and statistical considerations.” _Journal of Personality and Social Psychology_, *51*(6), 1173-1182. doi:10.1037/0022-3514.51.6.1173	background
 method:product-of-coefficients	MacKinnon DP, Lockwood CM, Hoffman JM, West SG, Sheets V (2002). “A comparison of methods to test mediation and other intervening variable effects.” _Psychological Methods_, *7*(1), 83-104. doi:10.1037/1082-989X.7.1.83
 method:product-of-coefficients	Preacher KJ, Hayes AF (2008). “Asymptotic and resampling strategies for assessing and comparing indirect effects in multiple mediator models.” _Behavior Research Methods_, *40*(3), 879-891. doi:10.3758/BRM.40.3.879
 method:promax	Hendrickson AE, White PO (1964). “Promax: a quick method for rotation to oblique simple structure.” _British Journal of Statistical Psychology_, *17*(1), 65-70. doi:10.1111/j.2044-8317.1964.tb00244.x
+method:proportion-ambiguous-clustering	Şenbabaoğlu Y, Michailidis G, Li JZ (2014). “Critical limitations of consensus clustering in class discovery.” _Scientific Reports_, *4*, 6207. doi:10.1038/srep06207
 method:proportional-odds	McCullagh P (1980). “Regression models for ordinal data.” _Journal of the Royal Statistical Society: Series B (Methodological)_, *42*(2), 109-127. doi:10.1111/j.2517-6161.1980.tb01109.x
 method:q3	Yen WM (1984). “Effects of local item dependence on the fit and equating performance of the three-parameter logistic model.” _Applied Psychological Measurement_, *8*(2), 125-145. doi:10.1177/014662168400800201
 method:q3	Marais I (2013). “Local dependence.” In Christensen KB, Kreiner S, Mesbah M (eds.), _Rasch Models in Health_, 111-130. ISTE, London. doi:10.1002/9781118574454.ch7
 method:q3	Christensen KB, Makransky G, Horton M (2017). “Critical values for Yen's Q3: identification of local dependence in the Rasch model using residual correlations.” _Applied Psychological Measurement_, *41*(3), 178-194. doi:10.1177/0146621616677520
 method:qq-plot	Wilk MB, Gnanadesikan R (1968). “Probability plotting methods for the analysis of data.” _Biometrika_, *55*(1), 1-17. doi:10.1093/biomet/55.1.1
+method:quantile-regression	Koenker R, Bassett G (1978). “Regression quantiles.” _Econometrica_, *46*(1), 33-50. doi:10.2307/1913643
+method:quantile-regression	Hendricks W, Koenker R (1992). “Hierarchical spline models for conditional quantiles and the demand for electricity.” _Journal of the American Statistical Association_, *87*(417), 58-68. doi:10.1080/01621459.1992.10475175	background
 method:quartimax	Neuhaus JO, Wrigley C (1954). “The quartimax method: an analytic approach to orthogonal simple structure.” _British Journal of Statistical Psychology_, *7*(2), 81-91. doi:10.1111/j.2044-8317.1954.tb00147.x
 method:quartimin	Carroll JB (1953). “An analytical solution for approximating simple structure in factor analysis.” _Psychometrika_, *18*(1), 23-38. doi:10.1007/BF02289025
 method:rajski-coherence	Rajski C (1961). “A metric space of discrete probability distributions.” _Information and Control_, *4*(4), 371-377. doi:10.1016/S0019-9958(61)80055-7
 method:ramsay-acceleration	Ramsay JO (1975). “Solving implicit equations in psychometric data analysis.” _Psychometrika_, *40*(3), 337-360. doi:10.1007/BF02291762
 method:ramsey-reset	Ramsey JB (1969). “Tests for specification errors in classical linear least-squares regression analysis.” _Journal of the Royal Statistical Society. Series B (Methodological)_, *31*(2), 350-371. doi:10.1111/j.2517-6161.1969.tb00796.x
+method:range-iqr-to-sd	Wan X, Wang W, Liu J, Tong T (2014). “Estimating the sample mean and standard deviation from the sample size, median, range and/or interquartile range.” _BMC Medical Research Methodology_, *14*, 135. doi:10.1186/1471-2288-14-135
 method:rank-biserial-correlation	Cureton EE (1956). “Rank-biserial correlation.” _Psychometrika_, *21*(3), 287-290. doi:10.1007/BF02289138
 method:rasch	Rasch G (1960). _Probabilistic Models for Some Intelligence and Attainment Tests_. Danish Institute for Educational Research, Copenhagen.
 method:rating-scale	Andrich D (1978). “A rating formulation for ordered response categories.” _Psychometrika_, *43*(4), 561-573. doi:10.1007/BF02293814
 method:relaxed-lasso	Meinshausen N (2007). “Relaxed Lasso.” _Computational Statistics & Data Analysis_, *52*(1), 374-393. doi:10.1016/j.csda.2006.12.019
 method:relaxed-lasso	Belloni A, Chernozhukov V (2013). “Least squares after model selection in high-dimensional sparse models.” _Bernoulli_, *19*(2), 521-547. doi:10.3150/11-BEJ410	background
+method:residual-centering	Little TD, Bovaird JA, Widaman KF (2006). “On the merits of orthogonalizing powered and product terms: implications for modeling interactions among latent variables.” _Structural Equation Modeling_, *13*(4), 497-519. doi:10.1207/s15328007sem1304_1
 method:revelle-beta	Revelle W (1979). “Hierarchical cluster analysis and the internal structure of tests.” _Multivariate Behavioral Research_, *14*(1), 57-74. doi:10.1207/s15327906mbr1401_4
 method:rfi	Bollen KA (1986). “Sample size and Bentler and Bonett's nonnormed fit index.” _Psychometrika_, *51*(3), 375-377. doi:10.1007/BF02294061
 method:ridge-regression	Hoerl AE, Kennard RW (1970). “Ridge regression: biased estimation for nonorthogonal problems.” _Technometrics_, *12*(1), 55-67. doi:10.1080/00401706.1970.10488634
+method:risk-ratio	Katz D, Baptista J, Azen SP, Pike MC (1978). “Obtaining confidence intervals for the risk ratio in cohort studies.” _Biometrics_, *34*(3), 469-474. doi:10.2307/2530610
 method:rmsea	Steiger JH, Lind JC (1980). “Statistically based tests for the number of common factors.” Paper presented at the annual meeting of the Psychometric Society, Iowa City.
 method:rmsea	Browne MW, Cudeck R (1993). “Alternative ways of assessing model fit.” In Bollen KA, Long JS (eds.), _Testing Structural Equation Models_, 136-162. Sage, Newbury Park.
 method:rmst	Irwin JO (1949). “The standard error of an estimate of expectation of life, with special reference to expectation of tumourless life in experiments with mice.” _The Journal of Hygiene_, *47*(2), 188-189. doi:10.1017/S0022172400014443
 method:rmst	Royston P, Parmar MKB (2013). “Restricted mean survival time: an alternative to the hazard ratio for the design and analysis of randomized trials with a time-to-event outcome.” _BMC Medical Research Methodology_, *13*, 152. doi:10.1186/1471-2288-13-152	background
+method:robust-r-squared	Renaud O, Victoria-Feser M (2010). “A robust coefficient of determination for regression.” _Journal of Statistical Planning and Inference_, *140*(7), 1852-1862. doi:10.1016/j.jspi.2010.01.008
 method:robust-sandwich	Lin DY, Wei LJ (1989). “The robust inference for the Cox proportional hazards model.” _Journal of the American Statistical Association_, *84*(408), 1074-1078. doi:10.1080/01621459.1989.10478874
+method:robust-variance-estimation	Hedges LV, Tipton E, Johnson MC (2010). “Robust variance estimation in meta-regression with dependent effect size estimates.” _Research Synthesis Methods_, *1*(1), 39-65. doi:10.1002/jrsm.5
+method:robust-variance-estimation	Tanner-Smith EE, Tipton E (2014). “Robust variance estimation with dependent effect sizes: practical considerations including a software tutorial in Stata and SPSS.” _Research Synthesis Methods_, *5*(1), 13-30. doi:10.1002/jrsm.1091	background
 method:rolling-origin-cv	Tashman LJ (2000). “Out-of-sample tests of forecasting accuracy: an analysis and review.” _International Journal of Forecasting_, *16*(4), 437-450. doi:10.1016/S0169-2070(00)00065-0
 method:rolling-origin-cv	Bergmeir C, Benítez JM (2012). “On the use of cross-validation for time series predictor evaluation.” _Information Sciences_, *191*, 192-213. doi:10.1016/j.ins.2011.12.028
 method:roy-largest-root	Roy SN (1953). “On a heuristic method of test construction and its use in multivariate analysis.” _The Annals of Mathematical Statistics_, *24*(2), 220-238. doi:10.1214/aoms/1177729029
@@ -552,7 +658,9 @@ method:scaled-difference-test	Satorra A, Bentler PM (2001). “A scaled differen
 method:schmid-leiman	Schmid J, Leiman JM (1957). “The development of hierarchical factor solutions.” _Psychometrika_, *22*(1), 53-61. doi:10.1007/BF02289209
 method:scott-rule	Scott DW (1979). “On optimal and data-based histograms.” _Biometrika_, *66*(3), 605-610. doi:10.1093/biomet/66.3.605
 method:scree-test	Cattell RB (1966). “The scree test for the number of factors.” _Multivariate Behavioral Research_, *1*(2), 245-276. doi:10.1207/s15327906mbr0102_10
-method:scree-test	Raîche G, Walls TA, Magis D, Riopel M, Blais J-G (2013). “Non-graphical solutions for Cattell's scree test.” _Methodology_, *9*(1), 23-29. doi:10.1027/1614-2241/a000051
+method:selection-model	Vevea JL, Hedges LV (1995). “A general linear model for estimating effect size in the presence of publication bias.” _Psychometrika_, *60*(3), 419-435. doi:10.1007/BF02294384
+method:selection-model	Iyengar S, Greenhouse JB (1988). “Selection models and the file drawer problem.” _Statistical Science_, *3*(1), 109-117. doi:10.1214/ss/1177013012	background
+method:selection-model	Hedges LV (1992). “Modeling publication selection effects in meta-analysis.” _Statistical Science_, *7*(2), 246-255. doi:10.1214/ss/1177011364	background
 method:semi-partial-correlation	Aloe AM, Becker BJ (2012). “An effect size for regression predictors in meta-analysis.” _Journal of Educational and Behavioral Statistics_, *37*(2), 278-297. doi:10.3102/1076998610396901
 method:sequential-response	Tutz G (1990). “Sequential item response models with an ordered response.” _British Journal of Mathematical and Statistical Psychology_, *43*(1), 39-55. doi:10.1111/j.2044-8317.1990.tb00925.x
 method:shannon-entropy	Shannon CE (1948). “A mathematical theory of communication.” _The Bell System Technical Journal_, *27*(3), 379-423. doi:10.1002/j.1538-7305.1948.tb01338.x
@@ -561,6 +669,11 @@ method:shapiro-francia	Royston P (1993). “A pocket-calculator algorithm for th
 method:shapiro-wilk	Shapiro SS, Wilk MB (1965). “An analysis of variance test for normality (complete samples).” _Biometrika_, *52*(3-4), 591-611. doi:10.1093/biomet/52.3-4.591
 method:shapiro-wilk	Royston JP (1982). “Algorithm AS 181: The W test for normality.” _Journal of the Royal Statistical Society. Series C (Applied Statistics)_, *31*(2), 176-180. doi:10.2307/2347986	background
 method:shapiro-wilk	Royston P (1995). “Remark AS R94: A remark on Algorithm AS 181: The W-test for normality.” _Journal of the Royal Statistical Society. Series C (Applied Statistics)_, *44*(4), 547-551. doi:10.2307/2986146
+method:sidak	Šidák Z (1967). “Rectangular confidence regions for the means of multivariate normal distributions.” _Journal of the American Statistical Association_, *62*(318), 626-633. doi:10.1080/01621459.1967.10482935
+method:signal-detection	Tanner WP Jr, Swets JA (1954). “A decision-making theory of visual detection.” _Psychological Review_, *61*(6), 401-409. doi:10.1037/h0058700
+method:signal-detection	Green DM, Swets JA (1966). _Signal Detection Theory and Psychophysics_. Wiley, New York.
+method:signed-modularity	Newman MEJ, Girvan M (2004). “Finding and evaluating community structure in networks.” _Physical Review E_, *69*(2), 026113. doi:10.1103/PhysRevE.69.026113	background
+method:signed-modularity	Gómez S, Jensen P, Arenas A (2009). “Analysis of community structure in networks of correlated data.” _Physical Review E_, *80*(1), 016114. doi:10.1103/PhysRevE.80.016114
 method:silhouette	Rousseeuw PJ (1987). “Silhouettes: a graphical aid to the interpretation and validation of cluster analysis.” _Journal of Computational and Applied Mathematics_, *20*, 53-65. doi:10.1016/0377-0427(87)90125-7
 method:silver-nonoverlapping-z	Silver NC, Hittner JB, May K (2004). “Testing dependent correlations with nonoverlapping variables: A Monte Carlo simulation.” _The Journal of Experimental Education_, *73*(1), 53-69. doi:10.3200/JEXE.71.1.53-70
 method:simple-exponential-smoothing	Brown RG (1959). _Statistical Forecasting for Inventory Control_. McGraw-Hill, New York.
@@ -573,16 +686,19 @@ method:sobel-test	Sobel ME (1982). “Asymptotic confidence intervals for indire
 method:somers-d	Somers RH (1962). “A new asymmetric measure of association for ordinal variables.” _American Sociological Review_, *27*(6), 799-811. doi:10.2307/2090408
 method:spearman-correlation	Bonett DG, Wright TA (2000). “Sample size requirements for estimating Pearson, Kendall and Spearman correlations.” _Psychometrika_, *65*(1), 23-28. doi:10.1007/BF02294183
 method:spectral-biclustering	Kluger Y, Basri R, Chang JT, Gerstein M (2003). “Spectral biclustering of microarray data: coclustering genes and conditions.” _Genome Research_, *13*(4), 703-716. doi:10.1101/gr.648603
+method:spinglass-community	Reichardt J, Bornholdt S (2006). “Statistical mechanics of community detection.” _Physical Review E_, *74*(1), 016110. doi:10.1103/PhysRevE.74.016110
+method:spinglass-community	Traag VA, Bruggeman J (2009). “Community detection in networks with positive and negative links.” _Physical Review E_, *80*(3), 036115. doi:10.1103/PhysRevE.80.036115
 method:spline-irt	Winsberg S, Thissen D, Wainer H (1984). “Fitting item characteristic curves with spline functions.” _ETS Research Report Series_, *1984*(2). doi:10.1002/j.2330-8516.1984.tb00080.x
 method:spline-irt	Ramsay JO, Winsberg S (1991). “Maximum marginal likelihood estimation for semiparametric item analysis.” _Psychometrika_, *56*(3), 365-379. doi:10.1007/BF02294480
-method:split-half	Spearman C (1910). “Correlation calculated from faulty data.” _British Journal of Psychology_, *3*(3), 271-295. doi:10.1111/j.2044-8295.1910.tb00206.x	background
-method:split-half	Brown W (1910). “Some experimental results in the correlation of mental abilities.” _British Journal of Psychology_, *3*(3), 296-322. doi:10.1111/j.2044-8295.1910.tb00207.x	background
 method:split-half	Rulon PJ (1939). “A simplified procedure for determining the reliability of a test by split-halves.” _Harvard Educational Review_, *9*, 99-103.
 method:squarem	Varadhan R, Roland C (2008). “Simple and globally convergent methods for accelerating the convergence of any EM algorithm.” _Scandinavian Journal of Statistics_, *35*(2), 335-353. doi:10.1111/j.1467-9469.2007.00585.x
 method:srmr	Maydeu-Olivares A (2013). “Goodness-of-fit assessment of item response theory models.” _Measurement: Interdisciplinary Research and Perspectives_, *11*(3), 71-101. doi:10.1080/15366367.2013.831680
 method:stability-selection	Meinshausen N, Bühlmann P (2010). “Stability selection.” _Journal of the Royal Statistical Society: Series B (Statistical Methodology)_, *72*(4), 417-473. doi:10.1111/j.1467-9868.2010.00740.x
 method:standard-error-of-measurement	Weir JP (2005). “Quantifying test-retest reliability using the intraclass correlation coefficient and the SEM.” _Journal of Strength and Conditioning Research_, *19*(1), 231-240. doi:10.1519/15184.1
 method:standard-error-of-measurement	de Vet HCW, Terwee CB, Knol DL, Bouter LM (2006). “When to use agreement versus reliability measures.” _Journal of Clinical Epidemiology_, *59*(10), 1033-1039. doi:10.1016/j.jclinepi.2005.10.015
+method:standardized-mean-change-change-score	Gibbons RD, Hedeker DR, Davis JM (1993). “Estimation of effect size from a series of experiments involving paired comparisons.” _Journal of Educational Statistics_, *18*(3), 271-279. doi:10.3102/10769986018003271
+method:standardized-mean-change-raw-score	Becker BJ (1988). “Synthesizing standardized mean-change measures.” _British Journal of Mathematical and Statistical Psychology_, *41*(2), 257-278. doi:10.1111/j.2044-8317.1988.tb00901.x
+method:standardized-mean-change-raw-score	Morris SB (2000). “Distribution of the standardized mean change effect size for meta-analysis on repeated measures.” _British Journal of Mathematical and Statistical Psychology_, *53*(1), 17-29. doi:10.1348/000711000159150	background
 method:steiger-nonoverlapping-z	Olkin I, Finn JD (1995). “Correlations redux.” _Psychological Bulletin_, *118*(1), 155-164. doi:10.1037/0033-2909.118.1.155
 method:stl	Cleveland RB, Cleveland WS, McRae JE, Terpenning I (1990). “STL: A seasonal-trend decomposition procedure based on loess.” _Journal of Official Statistics_, *6*(1), 3-73.
 method:stuart-maxwell	Stuart A (1955). “A test for homogeneity of the marginal distributions in a two-way classification.” _Biometrika_, *42*(3-4), 412-416. doi:10.1093/biomet/42.3-4.412
@@ -591,9 +707,15 @@ method:studentized-maximum-modulus	Hahn GJ, Hendrickson RW (1971). “A table of
 method:studentized-maximum-modulus	Stoline MR, Ury HK (1979). “Tables of the studentized maximum modulus distribution and an application to multiple comparisons among means.” _Technometrics_, *21*(1), 87-93. doi:10.1080/00401706.1979.10489726	background
 method:students-t-test	Student (1908). “The probable error of a mean.” _Biometrika_, *6*(1), 1-25. doi:10.2307/2331554
 method:sturges	Sturges HA (1926). “The choice of a class interval.” _Journal of the American Statistical Association_, *21*(153), 65-66. doi:10.1080/01621459.1926.10502161
+method:subgroup-analysis	Borenstein M, Hedges LV, Higgins JPT, Rothstein HR (2009). “Subgroup analyses.” In _Introduction to Meta-Analysis_, 149-186. Wiley, Chichester. doi:10.1002/9780470743386.ch19
 method:super-smoother	Friedman JH (1984). _A Variable Span Smoother_. Technical Report LCS 05, Department of Statistics, Stanford University.
 method:tandem-criteria	Comrey AL (1967). “Tandem criteria for analytic rotation in factor analysis.” _Psychometrika_, *32*(2), 143-154. doi:10.1007/BF02289422
+method:tau2-confidence-interval	Viechtbauer W (2007). “Confidence intervals for the amount of heterogeneity in meta-analysis.” _Statistics in Medicine_, *26*(1), 37-52. doi:10.1002/sim.2514
+method:tau2-paule-mandel	Paule RC, Mandel J (1982). “Consensus values and weighting factors.” _Journal of Research of the National Bureau of Standards_, *87*(5), 377-385. doi:10.6028/jres.087.022
+method:tau2-reml	Patterson HD, Thompson R (1971). “Recovery of inter-block information when block sizes are unequal.” _Biometrika_, *58*(3), 545-554. doi:10.1093/biomet/58.3.545
+method:tau2-sidik-jonkman	Sidik K, Jonkman JN (2005). “Simple heterogeneity variance estimation for meta-analysis.” _Journal of the Royal Statistical Society: Series C (Applied Statistics)_, *54*(2), 367-384. doi:10.1111/j.1467-9876.2005.00489.x
 method:ten-berge-factor-scores	Ten Berge JMF, Krijnen WP, Wansbeek T, Shapiro A (1999). “Some new results on correlation-preserving factor scores prediction methods.” _Linear Algebra and its Applications_, *289*(1-3), 311-318. doi:10.1016/S0024-3795(97)10007-6
+method:test-statistic-to-smd	Rosenthal R (1994). “Parametric measures of effect size.” In Cooper H, Hedges LV (eds.), _The Handbook of Research Synthesis_, 231-244. Russell Sage Foundation, New York.
 method:tetrachoric-correlation	Pearson K (1900). “Mathematical contributions to the theory of evolution. VII. On the correlation of characters not quantitatively measurable.” _Philosophical Transactions of the Royal Society of London. Series A_, *195*, 1-47. doi:10.1098/rsta.1900.0022
 method:tetrachoric-correlation	Brown MB, Benedetti JK (1977). “On the mean and variance of the tetrachoric correlation coefficient.” _Psychometrika_, *42*(3), 347-355. doi:10.1007/BF02293655
 method:theta	Assimakopoulos V, Nikolopoulos K (2000). “The theta model: a decomposition approach to forecasting.” _International Journal of Forecasting_, *16*(4), 521-530. doi:10.1016/S0169-2070(00)00066-2
@@ -605,6 +727,9 @@ method:tost	Westlake WJ (1981). “Response to T. B. L. Kirkwood: bioequivalence
 method:tost	Schuirmann DJ (1987). “A comparison of the two one-sided tests procedure and the power approach for assessing the equivalence of average bioavailability.” _Journal of Pharmacokinetics and Biopharmaceutics_, *15*(6), 657-680. doi:10.1007/BF01068419
 method:tost-nhst-combination	Lakens D (2017). “Equivalence tests: a practical primer for t tests, correlations, and meta-analyses.” _Social Psychological and Personality Science_, *8*(4), 355-362. doi:10.1177/1948550617697177
 method:trend-seasonal-strength	Wang X, Smith KA, Hyndman RJ (2006). “Characteristic-based clustering for time series data.” _Data Mining and Knowledge Discovery_, *13*(3), 335-364. doi:10.1007/s10618-005-0039-x
+method:trim-and-fill	Duval S, Tweedie R (2000). “A nonparametric ‘trim and fill’ method of accounting for publication bias in funnel plot asymmetry.” _Journal of the American Statistical Association_, *95*(449), 89-98. doi:10.1080/01621459.2000.10473905
+method:trim-and-fill	Duval S, Tweedie R (2000). “Trim and fill: a simple funnel-plot-based method of testing and adjusting for publication bias in meta-analysis.” _Biometrics_, *56*(2), 455-463. doi:10.1111/j.0006-341X.2000.00455.x
+method:trim-and-fill	Terrin N, Schmid CH, Lau J, Olkin I (2003). “Adjusting for publication bias in the presence of heterogeneity.” _Statistics in Medicine_, *22*(13), 2113-2126. doi:10.1002/sim.1461
 method:trimmed-mean-ci	Tukey JW, McLaughlin DH (1963). “Less vulnerable confidence and significance procedures for location based on a single sample: Trimming/Winsorization 1.” _Sankhyā: The Indian Journal of Statistics, Series A_, *25*(3), 331-352.
 method:trimmed-mean-ci	Yuen KK (1974). “The two-sample trimmed t for unequal population variances.” _Biometrika_, *61*(1), 165-170. doi:10.1093/biomet/61.1.165
 method:trimmed-means-linear-contrasts	Wilcox RR (2017). _Introduction to Robust Estimation and Hypothesis Testing_, 4th edition. Academic Press, San Diego, CA.
@@ -616,12 +741,14 @@ method:turnbull	Turnbull BW (1976). “The empirical distribution function with 
 method:type-ii-sums-of-squares	Yates F (1934). “The analysis of multiple classifications with unequal numbers in the different classes.” _Journal of the American Statistical Association_, *29*(185), 51-66. doi:10.1080/01621459.1934.10502686
 method:uls-factor-analysis	Jöreskog KG (1977). “Factor analysis by least-squares and maximum-likelihood methods.” In Enslein K, Ralston A, Wilf HS (eds.), _Statistical Methods for Digital Computers_, 125-153. Wiley, New York.
 method:uncertainty-coefficient	Theil H (1970). “On the estimation of relationships involving qualitative variables.” _American Journal of Sociology_, *76*(1), 103-154. doi:10.1086/224909
+method:unconstrained-product-indicator	Marsh HW, Wen Z, Hau KT (2004). “Structural equation models of latent interactions: evaluation of alternative estimation strategies and indicator construction.” _Psychological Methods_, *9*(3), 275-300. doi:10.1037/1082-989X.9.3.275
 method:unidimensionality-eigenvalue-ratio	Reckase MD (1979). “Unifactor latent trait models applied to multifactor tests: Results and implications.” _Journal of Educational Statistics_, *4*(3), 207-230. doi:10.3102/10769986004003207
 method:variance-inflation-factor	Marquardt DW (1970). “Generalized inverses, ridge regression, biased linear estimation, and nonlinear estimation.” _Technometrics_, *12*(3), 591-612. doi:10.1080/00401706.1970.10488699
 method:variance-inflation-factor	Fox J, Monette G (1992). “Generalized collinearity diagnostics.” _Journal of the American Statistical Association_, *87*(417), 178-183. doi:10.1080/01621459.1992.10475190
 method:varimin	Ertel S (2011). “Exploratory factor analysis revealing complex structure.” _Personality and Individual Differences_, *50*(2), 196-199. doi:10.1016/j.paid.2010.09.026
 method:violin-plot	Hintze JL, Nelson RD (1998). “Violin plots: a box plot-density trace synergism.” _The American Statistician_, *52*(2), 181-184. doi:10.1080/00031305.1998.10480559
 method:vss	Revelle W, Rocklin T (1979). “Very simple structure: an alternative procedure for estimating the optimal number of interpretable factors.” _Multivariate Behavioral Research_, *14*(4), 403-414. doi:10.1207/s15327906mbr1404_2
+method:wald-ci-to-variance	Higgins JPT, Thomas J, Chandler J, Cumpston M, Li T, Page MJ, Welch VA (eds.) (2019). _Cochrane Handbook for Systematic Reviews of Interventions_, 2nd edition. Wiley, Chichester. <https://training.cochrane.org/handbook>
 method:wald-test	Wald A (1943). “Tests of statistical hypotheses concerning several parameters when the number of observations is large.” _Transactions of the American Mathematical Society_, *54*(3), 426-482. doi:10.1090/S0002-9947-1943-0012401-3
 method:ward-linkage	Ward JH (1963). “Hierarchical grouping to optimize an objective function.” _Journal of the American Statistical Association_, *58*(301), 236-244. doi:10.1080/01621459.1963.10500845
 method:ward-linkage	Murtagh F, Legendre P (2014). “Ward's hierarchical agglomerative clustering method: which algorithms implement Ward's criterion?” _Journal of Classification_, *31*(3), 274-295. doi:10.1007/s00357-014-9161-z
@@ -664,6 +791,7 @@ paper:WRS2	Mair P, Wilcox R (2020). “Robust Statistical Methods in R Using the
 paper:biclust	Kaiser S, Leisch F (2008). “A Toolbox for Bicluster Analysis in R.” In _COMPSTAT 2008: Proceedings in Computational Statistics_, 201-208. Physica-Verlag, Heidelberg.
 paper:biotools	da Silva AR, Malafaia G, de Menezes IPP (2017). “biotools: Tools for Biometry and Applied Statistics in Agricultural Science.” _Genetics and Molecular Research_, *16*. doi:10.4238/gmr16029655
 paper:brglm2	Kosmidis I, Kenne Pagui EC, Sartori N (2020). “Mean and median bias reduction in generalized linear models.” _Statistics and Computing_, *30*(1), 43-59. doi:10.1007/s11222-019-09860-6
+paper:ca	Nenadic O, Greenacre M (2007). “Correspondence analysis in R, with two- and three-dimensional graphics: The ca package.” _Journal of Statistical Software_, *20*(3), 1-13. doi:10.18637/jss.v020.i03
 paper:car	Fox J, Weisberg S (2019). _An R Companion to Applied Regression_, Third edition. Sage, Thousand Oaks CA. <https://www.john-fox.ca/Companion/>
 paper:cluster	Struyf A, Hubert M, Rousseeuw P (1997). “Clustering in an Object-Oriented Environment.” _Journal of Statistical Software_, *1*(4), 1-30. doi:10.18637/jss.v001.i04
 paper:d3	Bostock M, Ogievetsky V, Heer J (2011). “D³: Data-Driven Documents.” _IEEE Transactions on Visualization and Computer Graphics_, *17*(12), 2301-2309. doi:10.1109/TVCG.2011.185
@@ -672,14 +800,18 @@ paper:effectsize	Ben-Shachar MS, Lüdecke D, Makowski D (2020). “effectsize: E
 paper:eha	Broström G (2022). _Event History Analysis with R_, 2nd edition. Chapman and Hall/CRC, Boca Raton. doi:10.1201/9780429503764
 paper:emmeans	Lenth RV (2016). “Least-Squares Means: The R Package lsmeans.” _Journal of Statistical Software_, *69*(1), 1-33. doi:10.18637/jss.v069.i01
 paper:forecast	Hyndman RJ, Khandakar Y (2008). “Automatic time series forecasting: the forecast package for R.” _Journal of Statistical Software_, *27*(3), 1-22. doi:10.18637/jss.v027.i03 <https://doi.org/10.18637/jss.v027.i03>.
+paper:glassoFast	Sustik MA, Calderhead B (2012). “GLASSOFAST: An efficient GLASSO implementation.” _UTCS Technical Report TR-12-29_. University of Texas at Austin, Austin, TX.
 paper:glmnet	Friedman J, Hastie T, Tibshirani R (2010). “Regularization Paths for Generalized Linear Models via Coordinate Descent.” _Journal of Statistical Software_, *33*(1), 1-22. doi:10.18637/jss.v033.i01
 paper:glmnet	Tay JK, Narasimhan B, Hastie T (2023). “Elastic Net Regularization Paths for All Generalized Linear Models.” _Journal of Statistical Software_, *106*(1), 1-31. doi:10.18637/jss.v106.i01	background
 paper:grpreg	Breheny P, Huang J (2015). “Group descent algorithms for nonconvex penalized linear and logistic regression models with grouped predictors.” _Statistics and Computing_, *25*(2), 173-187. doi:10.1007/s11222-013-9424-2
 paper:icenReg	Anderson-Bergman C (2017). “icenReg: Regression Models for Interval Censored Data in R.” _Journal of Statistical Software_, *81*(12), 1-23. doi:10.18637/jss.v081.i12
+paper:igraph	Csárdi G, Nepusz T (2006). “The igraph software package for complex network research.” _InterJournal_, *Complex Systems*, 1695. <https://igraph.org>.
+paper:igraph	Antonov M, Csárdi G, Horvát S, Müller K, Nepusz T, Noom D, Salmon M, Traag V, Welles BF, Zanini F (2023). “igraph enables fast and robust network analysis across programming languages.” _arXiv preprint arXiv:2311.10260_. doi:10.48550/arXiv.2311.10260	background
 paper:lavaan	Rosseel Y (2012). “lavaan: An R Package for Structural Equation Modeling.” _Journal of Statistical Software_, *48*(2), 1-36. doi:10.18637/jss.v048.i02 <https://doi.org/10.18637/jss.v048.i02>.
 paper:lme4	Bates D, Mächler M, Bolker B, Walker S (2015). “Fitting Linear Mixed-Effects Models Using lme4.” _Journal of Statistical Software_, *67*(1), 1-48. doi:10.18637/jss.v067.i01 <https://doi.org/10.18637/jss.v067.i01>.
 paper:lmtest	Zeileis A, Hothorn T (2002). “Diagnostic Checking in Regression Relationships.” _R News_, *2*(3), 7-10. <https://CRAN.R-project.org/doc/Rnews/>
 paper:mediation	Tingley D, Yamamoto T, Hirose K, Keele L, Imai K (2014). “mediation: R Package for Causal Mediation Analysis.” _Journal of Statistical Software_, *59*(5), 1-38. doi:10.18637/jss.v059.i05
+paper:metafor	Viechtbauer W (2010). “Conducting meta-analyses in R with the metafor package.” _Journal of Statistical Software_, *36*(3), 1-48. doi:10.18637/jss.v036.i03
 paper:mirt	Chalmers RP (2012). “mirt: A Multidimensional Item Response Theory Package for the R Environment.” _Journal of Statistical Software_, *48*(6), 1-29. doi:10.18637/jss.v048.i06 <https://doi.org/10.18637/jss.v048.i06>.
 paper:mokken	Van der Ark LA (2007). “Mokken Scale Analysis in R.” _Journal of Statistical Software_, *20*(11), 1-19. doi:10.18637/jss.v020.i11 <https://doi.org/10.18637/jss.v020.i11>.
 paper:mokken	Van der Ark LA (2012). “New Developments in Mokken Scale Analysis in R.” _Journal of Statistical Software_, *48*(5), 1-27. doi:10.18637/jss.v048.i05 <https://doi.org/10.18637/jss.v048.i05>.
@@ -691,6 +823,7 @@ paper:pROC	Robin X, Turck N, Hainard A, Tiberti N, Lisacek F, Sanchez J, Müller
 paper:pbkrtest	Halekoh U, Højsgaard S (2014). “A Kenward-Roger Approximation and Parametric Bootstrap Methods for Tests in Linear Mixed Models - The R Package pbkrtest.” _Journal of Statistical Software_, *59*(9), 1-30. doi:10.18637/jss.v059.i09
 paper:ppcor	Kim S (2015). “ppcor: an R package for a fast calculation to semi-partial correlation coefficients.” _Communications for Statistical Applications and Methods_, *22*(6), 665-674. doi:10.5351/CSAM.2015.22.6.665
 paper:pscl	Zeileis A, Kleiber C, Jackman S (2008). “Regression Models for Count Data in R.” _Journal of Statistical Software_, *27*(8), 1-25. doi:10.18637/jss.v027.i08
+paper:quantreg	Koenker R (2005). _Quantile Regression_. Cambridge University Press, Cambridge. doi:10.1017/CBO9780511754098
 paper:sandwich	Zeileis A (2004). “Econometric Computing with HC and HAC Covariance Matrix Estimators.” _Journal of Statistical Software_, *11*(10), 1-17. doi:10.18637/jss.v011.i10
 paper:sandwich	Zeileis A (2006). “Object-Oriented Computation of Sandwich Estimators.” _Journal of Statistical Software_, *16*(9), 1-16. doi:10.18637/jss.v016.i09	background
 paper:sandwich	Zeileis A, Köll S, Graham N (2020). “Various Versatile Variances: An Object-Oriented Implementation of Clustered Covariances in R.” _Journal of Statistical Software_, *95*(1), 1-36. doi:10.18637/jss.v095.i01	background
@@ -703,30 +836,40 @@ ppcor	Kim S (2015). _ppcor: Partial and Semi-Partial (Part) Correlation_. doi:10
 pscl	Jackman S (2024). _pscl: Classes and Methods for R Developed in the Political Science Computational Laboratory_. University of Sydney, Sydney, Australia. R package version {version}, <https://github.com/atahk/pscl/>.
 psych	Revelle W (2026). _psych: Procedures for Psychological, Psychometric, and Personality Research_. Northwestern University, Evanston, Illinois. R package version {version}, <https://CRAN.R-project.org/package=psych>.
 pwr	Champely S (2020). _pwr: Basic Functions for Power Analysis_. doi:10.32614/CRAN.package.pwr <https://doi.org/10.32614/CRAN.package.pwr>. R package version {version}.
+quantreg	Koenker R (2025). _quantreg: Quantile Regression_. doi:10.32614/CRAN.package.quantreg <https://doi.org/10.32614/CRAN.package.quantreg>. R package version {version}.
 ref:agresti-2002	Agresti A (2002). _Categorical Data Analysis_, 2nd edition. Wiley, Hoboken, NJ. doi:10.1002/0471249688
+ref:banerjee-2008	Banerjee O, El Ghaoui L, d'Aspremont A (2008). “Model selection through sparse maximum likelihood estimation for multivariate Gaussian or binary data.” _Journal of Machine Learning Research_, *9*, 485-516.
 ref:bentler-bonett-1980	Bentler PM, Bonett DG (1980). “Significance tests and goodness of fit in the analysis of covariance structures.” _Psychological Bulletin_, *88*(3), 588-606. doi:10.1037/0033-2909.88.3.588
 ref:birnbaum-1968	Birnbaum A (1968). “Some latent trait models and their use in inferring an examinee's ability.” In Lord FM, Novick MR, _Statistical Theories of Mental Test Scores_, 397-479. Addison-Wesley, Reading.
 ref:box-1954	Box GEP (1954). “Some theorems on quadratic forms applied in the study of analysis of variance problems, II. Effects of inequality of variance and of correlation between errors in the two-way classification.” _The Annals of Mathematical Statistics_, *25*(3), 484-498. doi:10.1214/aoms/1177728717
 ref:box-jenkins-1970	Box GEP, Jenkins GM (1970). _Time Series Analysis: Forecasting and Control_. Holden-Day, San Francisco.
+ref:brown-1910	Brown W (1910). “Some experimental results in the correlation of mental abilities.” _British Journal of Psychology_, *3*(3), 296-322. doi:10.1111/j.2044-8295.1910.tb00207.x
 ref:brown-forsythe-1974	Brown MB, Forsythe AB (1974). “Robust tests for the equality of variances.” _Journal of the American Statistical Association_, *69*(346), 364-367. doi:10.1080/01621459.1974.10482955
 ref:browne-1974	Browne MW (1974). “Generalized least squares estimators in the analysis of covariance structures.” _South African Statistical Journal_, *8*(1), 1-24.
 ref:browne-2001	Browne MW (2001). “An overview of analytic rotation in exploratory factor analysis.” _Multivariate Behavioral Research_, *36*(1), 111-150. doi:10.1207/s15327906mbr3601_05
 ref:burnham-anderson-2002	Burnham KP, Anderson DR (2002). _Model Selection and Multimodel Inference: A Practical Information-Theoretic Approach_, Second edition. Springer, New York. doi:10.1007/b97636
+ref:chen-chen-2008	Chen J, Chen Z (2008). “Extended Bayesian information criteria for model selection with large model spaces.” _Biometrika_, *95*(3), 759-771. doi:10.1093/biomet/asn034
 ref:cochran-1954	Cochran WG (1954). “Some methods for strengthening the common χ² tests.” _Biometrics_, *10*(4), 417-451. doi:10.2307/3001616
+ref:cochran-1954-combination	Cochran WG (1954). “The combination of estimates from different experiments.” _Biometrics_, *10*(1), 101-129. doi:10.2307/3001666
 ref:conover-1999	Conover WJ (1999). _Practical Nonparametric Statistics_, 3rd edition. John Wiley & Sons, New York.
 ref:cox-1972	Cox DR (1972). “Regression models and life-tables.” _Journal of the Royal Statistical Society. Series B (Methodological)_, *34*(2), 187-202. doi:10.1111/j.2517-6161.1972.tb00899.x
 ref:cox-snell-1989	Cox DR, Snell EJ (1989). _Analysis of Binary Data_, Second edition. Chapman & Hall, London.
 ref:cramer-1946	Cramér H (1946). _Mathematical Methods of Statistics_. Princeton University Press, Princeton, NJ.
 ref:dagostino-1970	D'Agostino RB (1970). “Transformation to normality of the null distribution of g₁.” _Biometrika_, *57*(3), 679-681. doi:10.1093/biomet/57.3.679
+ref:dersimonian-laird-1986	DerSimonian R, Laird N (1986). “Meta-analysis in clinical trials.” _Controlled Clinical Trials_, *7*(3), 177-188. doi:10.1016/0197-2456(86)90046-2
 ref:dunn-clark-1969	Dunn OJ, Clark VA (1969). “Correlation coefficients measured on the same individuals.” _Journal of the American Statistical Association_, *64*(325), 366-377. doi:10.1080/01621459.1969.10500981
 ref:efron-tibshirani-1993	Efron B, Tibshirani RJ (1993). _An Introduction to the Bootstrap_. Chapman & Hall, New York. doi:10.1007/978-1-4899-4541-9
+ref:epskamp-fried-2018	Epskamp S, Fried EI (2018). “A tutorial on regularized partial correlation networks.” _Psychological Methods_, *23*(4), 617-634. doi:10.1037/met0000167
 ref:fisher-1925	Fisher RA (1925). _Statistical Methods for Research Workers_. Oliver & Boyd, Edinburgh.
 ref:girden-1992	Girden ER (1992). _ANOVA: Repeated Measures_. Sage, Newbury Park, CA.
 ref:gorsuch-1983	Gorsuch RL (1983). _Factor Analysis_, 2nd edition. Lawrence Erlbaum Associates, Hillsdale, NJ.
 ref:gower-1967	Gower JC (1967). “A comparison of some methods of cluster analysis.” _Biometrics_, *23*(4), 623-637. doi:10.2307/2528417
+ref:greenacre-2017	Greenacre M (2017). _Correspondence Analysis in Practice_, 3rd edition. Chapman and Hall/CRC, Boca Raton, FL. doi:10.1201/9781315369983
 ref:grice-2001	Grice JW (2001). “Computing and evaluating factor scores.” _Psychological Methods_, *6*(4), 430-450. doi:10.1037/1082-989X.6.4.430
+ref:grier-1971	Grier JB (1971). “Nonparametric indexes for sensitivity and bias: Computing formulas.” _Psychological Bulletin_, *75*(6), 424-429. doi:10.1037/h0031246
 ref:hanley-mcneil-1982	Hanley JA, McNeil BJ (1982). “The meaning and use of the area under a receiver operating characteristic (ROC) curve.” _Radiology_, *143*(1), 29-36. doi:10.1148/radiology.143.1.7063747
 ref:hedges-olkin-1985	Hedges LV, Olkin I (1985). _Statistical Methods for Meta-Analysis_. Academic Press, Orlando, FL.
+ref:hedges-vevea-1998	Hedges LV, Vevea JL (1998). “Fixed- and random-effects models in meta-analysis.” _Psychological Methods_, *3*(4), 486-504. doi:10.1037/1082-989X.3.4.486
 ref:hu-bentler-1999	Hu L, Bentler PM (1999). “Cutoff criteria for fit indexes in covariance structure analysis: conventional criteria versus new alternatives.” _Structural Equation Modeling: A Multidisciplinary Journal_, *6*(1), 1-55. doi:10.1080/10705519909540118
 ref:hyndman-athanasopoulos-2021	Hyndman RJ, Athanasopoulos G (2021). _Forecasting: Principles and Practice_, 3rd edition. OTexts, Melbourne. <https://OTexts.com/fpp3>
 ref:kaiser-1958	Kaiser HF (1958). “The varimax criterion for analytic rotation in factor analysis.” _Psychometrika_, *23*(3), 187-200. doi:10.1007/BF02289233
@@ -737,6 +880,7 @@ ref:kenny-kaneko-mccoach-2015	Kenny DA, Kaneko B, McCoach DB (2015). “The perf
 ref:kerby-2014	Kerby DS (2014). “The simple difference formula: an approach to teaching nonparametric correlation.” _Comprehensive Psychology_, *3*, 11.IT.3.1. doi:10.2466/11.IT.3.1
 ref:lakens-2013	Lakens D (2013). “Calculating and reporting effect sizes to facilitate cumulative science: a practical primer for t-tests and ANOVAs.” _Frontiers in Psychology_, *4*, 863. doi:10.3389/fpsyg.2013.00863
 ref:lord-1980	Lord FM (1980). _Applications of Item Response Theory to Practical Testing Problems_. Lawrence Erlbaum Associates, Hillsdale.
+ref:macmillan-creelman-2005	Macmillan NA, Creelman CD (2005). _Detection Theory: A User's Guide_, 2nd edition. Lawrence Erlbaum Associates, Mahwah, NJ.
 ref:mokken-1971	Mokken RJ (1971). _A Theory and Procedure of Scale Analysis: With Applications in Political Research_. De Gruyter, Berlin.
 ref:nelder-wedderburn-1972	Nelder JA, Wedderburn RWM (1972). “Generalized linear models.” _Journal of the Royal Statistical Society: Series A (General)_, *135*(3), 370-384. doi:10.2307/2344614
 ref:olejnik-algina-2003	Olejnik S, Algina J (2003). “Generalized eta and omega squared statistics: measures of effect size for some common research designs.” _Psychological Methods_, *8*(4), 434-447. doi:10.1037/1082-989X.8.4.434
@@ -746,22 +890,27 @@ ref:pearson-1900	Pearson K (1900). “On the criterion that a given system of de
 ref:reise-bonifay-haviland-2013	Reise SP, Bonifay WE, Haviland MG (2013). “Scoring and modeling psychological measures in the presence of multidimensionality.” _Journal of Personality Assessment_, *95*(2), 129-140. doi:10.1080/00223891.2012.725437
 ref:revelle-condon-2019	Revelle W, Condon DM (2019). “Reliability from α to ω: a tutorial.” _Psychological Assessment_, *31*(12), 1395-1411. doi:10.1037/pas0000754
 ref:rosenthal-1991	Rosenthal R (1991). _Meta-Analytic Procedures for Social Research_, revised edition. Sage, Newbury Park, CA.
+ref:satopaa-2011	Satopää V, Albrecht J, Irwin D, Raghavan B (2011). “Finding a ‘kneedle’ in a haystack: detecting knee points in system behavior.” In _2011 31st International Conference on Distributed Computing Systems Workshops_, 166-171. IEEE, Piscataway. doi:10.1109/ICDCSW.2011.20
 ref:silver-dunlap-1987	Silver NC, Dunlap WP (1987). “Averaging correlation coefficients: Should Fisher's z transformation be used?” _Journal of Applied Psychology_, *72*(1), 146-148. doi:10.1037/0021-9010.72.1.146
 ref:silverman-1986	Silverman BW (1986). _Density Estimation for Statistics and Data Analysis_. Chapman and Hall, London.
 ref:simes-1986	Simes RJ (1986). “An improved Bonferroni procedure for multiple tests of significance.” _Biometrika_, *73*(3), 751-754. doi:10.1093/biomet/73.3.751
 ref:sokal-michener-1958	Sokal RR, Michener CD (1958). “A statistical method for evaluating systematic relationships.” _University of Kansas Science Bulletin_, *38*, 1409-1438.
 ref:sorbom-1989	Sörbom D (1989). “Model modification.” _Psychometrika_, *54*(3), 371-384. doi:10.1007/BF02294623
 ref:spearman-1904	Spearman C (1904). “The proof and measurement of association between two things.” _The American Journal of Psychology_, *15*(1), 72-101. doi:10.2307/1412159
+ref:spearman-1910	Spearman C (1910). “Correlation calculated from faulty data.” _British Journal of Psychology_, *3*(3), 271-295. doi:10.1111/j.2044-8295.1910.tb00206.x
 ref:speed-1978	Speed FM, Hocking RR, Hackney OP (1978). “Methods of analysis of linear models with unbalanced data.” _Journal of the American Statistical Association_, *73*(361), 105-112. doi:10.1080/01621459.1978.10480012
+ref:stanislaw-todorov-1999	Stanislaw H, Todorov N (1999). “Calculation of signal detection theory measures.” _Behavior Research Methods, Instruments, & Computers_, *31*(1), 137-149. doi:10.3758/BF03207704
 ref:steiger-1980	Steiger JH (1980). “Tests for comparing elements of a correlation matrix.” _Psychological Bulletin_, *87*(2), 245-251. doi:10.1037/0033-2909.87.2.245
 ref:therneau-grambsch-2000	Therneau TM, Grambsch PM (2000). _Modeling Survival Data: Extending the Cox Model_. Springer, New York. doi:10.1007/978-1-4757-3294-8
 ref:tomczak-tomczak-2014	Tomczak M, Tomczak E (2014). “The need to report effect size estimates revisited. An overview of some recommended measures of effect size.” _Trends in Sport Sciences_, *1*(21), 19-25.
 ref:venables-ripley-2002	Venables WN, Ripley BD (2002). _Modern Applied Statistics with S_, Fourth edition. Springer, New York. doi:10.1007/978-0-387-21706-2
+ref:viechtbauer-2005	Viechtbauer W (2005). “Bias and efficiency of meta-analytic variance estimators in the random-effects model.” _Journal of Educational and Behavioral Statistics_, *30*(3), 261-293. doi:10.3102/10769986030003261
 ref:wellner-1997	Wellner JA, Zhan Y (1997). “A hybrid algorithm for computation of the nonparametric maximum likelihood estimator from censored data.” _Journal of the American Statistical Association_, *92*(439), 945-959. doi:10.1080/01621459.1997.10474049
 ref:wilcox-2009	Wilcox RR (2009). _Basic Statistics: Understanding Conventional Methods and Modern Insights_. Oxford University Press, New York. doi:10.1093/oso/9780195315103.001.0001
 ref:wilcoxon-1945	Wilcoxon F (1945). “Individual comparisons by ranking methods.” _Biometrics Bulletin_, *1*(6), 80-83. doi:10.2307/3001968
 ref:wright-masters-1982	Wright BD, Masters GN (1982). _Rating Scale Analysis_. MESA Press, Chicago.
 ref:zinbarg-2005	Zinbarg RE, Revelle W, Yovel I, Li W (2005). “Cronbach's α, Revelle's β, and McDonald's ωH: their relations with each other and two alternative conceptualizations of reliability.” _Psychometrika_, *70*(1), 123-133. doi:10.1007/s11336-003-0974-7
+robustbase	Maechler M, Rousseeuw P, Croux C, Todorov V, Ruckstuhl A, Salibian-Barrera M, Verbeke T, Koller M, Conceicao ELT, di Palma MA (2026). _robustbase: Basic Robust Statistics_. R package version {version}, <https://CRAN.R-project.org/package=robustbase>.
 sandwich	Zeileis A, Lumley T (2026). _sandwich: Robust Covariance Matrix Estimators_. R package version {version}, <https://sandwich.R-Forge.R-project.org/>.
 semTools	Jorgensen TD, Pornprasertmanit S, Schoemann AM, Rosseel Y (2026). _semTools: Useful tools for structural equation modeling_. R package version {version}, <https://CRAN.R-project.org/package=semTools>.
 stabs	Hofner B, Hothorn T (2026). _stabs: Stability Selection with Error Control_. R package version {version}, <https://CRAN.R-project.org/package=stabs>.
