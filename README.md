@@ -168,6 +168,8 @@ The text is whatever R's `citation()` emits, because that is where most of it co
 
 **Never type a tab inside the text.** The tab is a field separator and nothing else — the reference would be silently truncated.
 
+**An article published online first takes the year of its issue.** Once it has a volume, issue and pages, the year is the one that issue appeared in — the version those numbers belong to — even where Crossref's "issued" date is the earlier online one. Before it has an issue, give the online year and no volume or pages.
+
 ## File rules
 
 Both files follow the same shape:

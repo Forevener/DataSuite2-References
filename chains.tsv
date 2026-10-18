@@ -9,10 +9,12 @@ method:akaike-weights	ref:burnham-anderson-2002
 method:ancova	ref:fisher-1925	background
 method:anderson-darling-k-sample	method:anderson-darling	background
 method:anderson-rubin-factor-scores	ref:grice-2001	background
+method:anti-image-cutoff	ref:hair-2019
 method:arima	ref:box-jenkins-1970
 method:auc	ref:hanley-mcneil-1982
 method:auto-arima	paper:forecast
 method:autocorrelation-function	ref:box-jenkins-1970
+method:average-contribution-threshold	ref:greenacre-2017
 method:average-linkage	ref:sokal-michener-1958
 method:b-double-prime	ref:grier-1971	background
 method:bartlett-factor-scores	ref:grice-2001	background
@@ -21,8 +23,13 @@ method:benjamini-yekutieli	method:benjamini-hochberg
 method:bifactor-indices	ref:reise-bonifay-haviland-2013	background
 method:binomial-test	ref:conover-1999
 method:biserial-correlation	method:polyserial-correlation
+method:bootstrap-replications	ref:efron-tibshirani-1993
+method:box-m	method:approximately-equal-groups
+method:box-m	ref:tabachnick-fidell-2019	background
 method:centroid-linkage	ref:sokal-michener-1958
 method:centroid-linkage	ref:gower-1967
+method:cfa-loading-benchmarks	ref:comrey-lee-1992
+method:cfa-loading-benchmarks	ref:hair-2019
 method:cfi	ref:hu-bentler-1999	background
 method:chi-square-goodness-of-fit	ref:pearson-1900
 method:chi-square-independence	ref:pearson-1900
@@ -32,10 +39,14 @@ method:cochran-mantel-haenszel	ref:cochran-1954
 method:cohens-d	method:cohen-benchmarks
 method:cohens-d-av	ref:lakens-2013
 method:cohens-dz	ref:lakens-2013
+method:cohens-f2-wilks	method:cohen-benchmarks
 method:cohens-g	method:cohen-benchmarks
 method:cohens-h	method:cohen-benchmarks
+method:cohens-q	method:cohen-benchmarks
 method:cohens-w	method:cohen-benchmarks
+method:common-language-benchmarks	ref:vargha-delaney-2000
 method:common-language-effect-size	ref:hanley-mcneil-1982	background
+method:common-language-effect-size	ref:vargha-delaney-2000
 method:conover-friedman	ref:conover-1999
 method:correction-for-attenuation	ref:spearman-1904
 method:correlation-ratio	ref:fisher-1925	background
@@ -51,8 +62,8 @@ method:cramers-v-bias-corrected	ref:pearson-1900	background
 method:cumulative-incidence	ref:kalbfleisch-prentice-2002	background
 method:d-separation-test	ref:fisher-1925	background
 method:dagostino-pearson	ref:dagostino-1970
+method:dynamic-harmonic-regression	ref:hyndman-athanasopoulos-2021
 method:ebic-glasso	ref:chen-chen-2008	background
-method:efa-benchmarks	ref:gorsuch-1983
 method:elastic-net	method:lasso	background
 method:elastic-net	method:ridge-regression	background
 method:elbow-method	ref:satopaa-2011	background
@@ -66,6 +77,7 @@ method:fisher-z-homogeneity	ref:hedges-olkin-1985
 method:fixed-effect-meta	ref:cochran-1954-combination
 method:fixed-effect-meta	ref:hedges-vevea-1998
 method:fixed-effect-meta	ref:hedges-olkin-1985	background
+method:floor-ceiling-effects	ref:terwee-2007
 method:gaussian-graphical-model	ref:epskamp-fried-2018	background
 method:generalized-eta-squared	ref:olejnik-algina-2003
 method:geomin	ref:browne-2001	background
@@ -87,7 +99,10 @@ method:holt-winters	method:holt-linear-trend
 method:hommel	ref:simes-1986
 method:huynh-feldt	ref:box-1954	background
 method:huynh-feldt	ref:girden-1992	background
+method:icc	ref:koo-li-2016
+method:icc-benchmarks	ref:koo-li-2016
 method:ifi	ref:hu-bentler-1999	background
+method:indirect-bootstrap-replications	ref:preacher-hayes-2008
 method:infit-outfit	ref:wright-masters-1982
 method:infomax-rotation	ref:browne-2001
 method:interval-censored-cox	ref:cox-1972	background
@@ -98,6 +113,8 @@ method:kaiser-normalization	ref:kaiser-1958
 method:kendall-tau	ref:kendall-1945
 method:kernel-density-estimation	ref:silverman-1986
 method:levene-test	ref:brown-forsythe-1974
+method:loading-salience	ref:comrey-lee-1992
+method:mahalanobis-outlier-cutoff	ref:tabachnick-fidell-2019
 method:mann-whitney-u	ref:wilcoxon-1945
 method:mase	ref:hyndman-athanasopoulos-2021	background
 method:mcdonald-omega	ref:revelle-condon-2019	background
@@ -111,6 +128,7 @@ method:modification-index	ref:sorbom-1989
 method:mokken	ref:mokken-1971
 method:monotonicity	ref:mokken-1971	background
 method:moving-average	ref:hyndman-athanasopoulos-2021	background
+method:multicollinearity-correlation-cutoff	ref:tabachnick-fidell-2019
 method:multiple-correspondence-analysis	ref:greenacre-2017
 method:nagelkerke-r2	ref:cox-snell-1989	background
 method:naive-forecast	ref:hyndman-athanasopoulos-2021
@@ -122,25 +140,31 @@ method:omega-hierarchical	ref:zinbarg-2005
 method:one-way-anova	ref:fisher-1925
 method:page-r	ref:spearman-1904
 method:pam	ref:kaufman-rousseeuw-1990
+method:parametric-bootstrap-test	ref:efron-tibshirani-1993
 method:partial-correlation	ref:wilcox-2009	background
 method:partial-omega-squared	method:omega-squared
 method:partial-omega-squared	ref:olejnik-algina-2003	background
+method:pca-coverage-benchmarks	ref:hair-2019
 method:pearson-correlation	method:fisher-z-transformation
 method:percentile-bootstrap	ref:efron-tibshirani-1993	background
 method:person-separation	ref:wright-masters-1982
 method:phi-coefficient	ref:pearson-1900	background
 method:poisson-regression	ref:nelder-wedderburn-1972
+method:pretest-posttest-control-d	ref:morris-deshon-2002	background
+method:product-of-coefficients	ref:preacher-hayes-2008
 method:random-effects-meta	ref:dersimonian-laird-1986
 method:random-effects-meta	ref:hedges-vevea-1998
 method:random-effects-meta	ref:hedges-olkin-1985	background
 method:rank-biserial-correlation	ref:kerby-2014
 method:rank-epsilon-squared	ref:tomczak-tomczak-2014
 method:rank-eta-squared	ref:tomczak-tomczak-2014
+method:raw-score-metric	ref:morris-deshon-2002
+method:reliability-redundancy	ref:terwee-2007
 method:repeated-measures-anova	ref:fisher-1925
 method:revelle-beta	ref:zinbarg-2005
 method:rfi	ref:hu-bentler-1999	background
 method:rmsea	ref:hu-bentler-1999	background
-method:rmsea	ref:kenny-kaneko-mccoach-2015
+method:rmsea	ref:kenny-kaniskan-mccoach-2015
 method:score-test	ref:sorbom-1989
 method:scree-test	ref:satopaa-2011	background
 method:semi-partial-correlation	method:partial-correlation
@@ -161,7 +185,7 @@ method:spearman-correlation	ref:spearman-1904
 method:split-half	ref:brown-1910	background
 method:split-half	ref:revelle-condon-2019	background
 method:split-half	ref:spearman-1910	background
-method:srmr	ref:hu-bentler-1999
+method:srmr-sem	ref:hu-bentler-1999
 method:steiger-nonoverlapping-z	ref:dunn-clark-1969	background
 method:steiger-nonoverlapping-z	ref:olkin-siotani-1976
 method:steiger-nonoverlapping-z	ref:steiger-1980
@@ -169,6 +193,7 @@ method:steiger-pattern-equality	ref:olkin-siotani-1976
 method:steiger-pattern-equality	ref:steiger-1980
 method:stuart-maxwell	ref:agresti-2002	background
 method:subgroup-analysis	ref:hedges-olkin-1985	background
+method:targeting-efficiency	ref:wright-stone-1979
 method:tau2-dersimonian-laird	ref:dersimonian-laird-1986
 method:tau2-dersimonian-laird	ref:viechtbauer-2005	background
 method:tau2-paule-mandel	ref:viechtbauer-2005	background
@@ -184,6 +209,7 @@ method:type-i-sums-of-squares	ref:fisher-1925
 method:type-i-sums-of-squares	ref:speed-1978	background
 method:type-ii-sums-of-squares	ref:speed-1978	background
 method:type-iii-sums-of-squares	ref:speed-1978
+method:unidimensionality-eigenvalue-ratio	ref:lord-1980
 method:varimax	ref:kaiser-1958
 method:welchs-g	method:hedges-g	background
 method:welchs-g	method:welchs-d
@@ -192,6 +218,7 @@ method:wilcoxon-signed-rank	ref:wilcoxon-1945
 method:williams-t2	ref:olkin-1967
 method:williams-t2	ref:steiger-1980
 method:wls-factor-analysis	ref:browne-1974
+method:wright-map	ref:wright-stone-1979
 method:zero-inflated-negative-binomial	method:zero-inflated-poisson	background
 paper:MASS	ref:venables-ripley-2002
 paper:nnet	ref:venables-ripley-2002
