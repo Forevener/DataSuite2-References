@@ -205,7 +205,7 @@ Both files follow the same shape:
 14. a straight double quote, or LaTeX markup like `\command{…}`;
 15. a DOI written as a link, or as `doi: 10.x` or `DOI:10.x`.
 
-It also **warns** when two same-year rows read like the same work typed differently. If they really are different works, ignore it.
+It also **warns** when two same-year rows read like the same work typed differently. Two rows that each carry a DOI, or each a page range, and differ in it count as different works and are not compared – two chapters of one book are told apart that way. If they really are different works and still draw the warning, ignore it.
 
 **In `chains.tsv`**
 

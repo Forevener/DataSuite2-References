@@ -216,20 +216,30 @@ function checkReferences(file, report) {
 	// because one prolific author publishing twice in a year is ordinary and not what we are after.
 	// Package rows are left out: their boilerplate makes any two look alike, and a second row for
 	// one package is already an error above.
+	// Two rows that each carry a DOI, or each a page range, and differ in it are told apart by that alone:
+	// two chapters of one book (Kaufman & Rousseeuw's ch. 2 and ch. 4) share nearly every word and are
+	// still two works.
 	const words = text => new Set(text.toLowerCase().replace(/[_*“”‘’(),.;:<>]/g, " ").split(/\s+/).filter(Boolean));
+	const doiOf = text => (/doi:(10\.[^\s,]+)/.exec(text)?.[1] ?? "").replace(/\.$/, "").toLowerCase();
+	const pagesOf = text => {
+		const ranges = [...text.replace(/\(\d{4}[a-z]?\)/g, "").matchAll(/\b(\d{1,5})\s*[–-]\s*(\d{1,5})\b/g)];
+		return ranges.length ? `${ranges.at(-1)[1]}-${ranges.at(-1)[2]}` : "";
+	};
+	const apart = (x, y) => x !== "" && y !== "" && x !== y;
 	const byYear = new Map();
 	for (const row of rows) {
 		if (namespaceOf(row.slug) === "package") continue;
 		const year = /\((\d{4})[a-z]?\)/.exec(row.text);
 		if (!year) continue;
 		if (!byYear.has(year[1])) byYear.set(year[1], []);
-		byYear.get(year[1]).push({ ...row, words: words(row.text) });
+		byYear.get(year[1]).push({ ...row, words: words(row.text), doi: doiOf(row.text), pages: pagesOf(row.text) });
 	}
 	for (const group of byYear.values()) {
 		for (let i = 0; i < group.length; i++) {
 			for (let j = i + 1; j < group.length; j++) {
 				const [a, b] = [group[i], group[j]];
 				if (a.slug === b.slug || a.text === b.text) continue;
+				if (apart(a.doi, b.doi) || apart(a.pages, b.pages)) continue;
 				const shared = [...a.words].filter(w => b.words.has(w)).length;
 				if (shared / new Set([...a.words, ...b.words]).size >= 0.6) {
 					report.warn(name, b.n, `looks like the same work as line ${a.n} under "${a.slug}", typed differently. If it is the same, keep one copy and chain to it; if the two really are different works, ignore this.`);

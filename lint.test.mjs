@@ -165,6 +165,11 @@ const cases = [
 		expect: "looks like the same work",
 		fatal: false
 	},
+	{
+		name: "two chapters of one book, told apart by their DOIs",
+		corpus: { references: REFERENCES.toSpliced(HOMMEL, 1, row("method:hommel", SIMES.replace("751-754", "755-758").replace("73.3.751", "73.3.755"))) },
+		clean: true
+	},
 
 	// references.tsv – the text itself.
 	{

@@ -10,10 +10,12 @@ method:ancova	ref:fisher-1925	background
 method:anderson-darling-k-sample	method:anderson-darling	background
 method:anderson-rubin-factor-scores	ref:grice-2001	background
 method:anti-image-cutoff	ref:hair-2019
+method:ar-spectrum	ref:venables-ripley-2002	background
 method:arima	ref:box-jenkins-1970
 method:auc	ref:hanley-mcneil-1982
 method:auto-arima	paper:forecast
 method:autocorrelation-function	ref:box-jenkins-1970
+method:autocorrelation-time-window	ref:mannattil-2017
 method:average-contribution-threshold	ref:greenacre-2017
 method:average-linkage	ref:sokal-michener-1958
 method:b-double-prime	ref:grier-1971	background
@@ -26,6 +28,7 @@ method:biserial-correlation	method:polyserial-correlation
 method:bootstrap-replications	ref:efron-tibshirani-1993
 method:box-m	method:approximately-equal-groups
 method:box-m	ref:tabachnick-fidell-2019	background
+method:categorical-recurrence	ref:wallot-leonardi-2018	background
 method:centroid-linkage	ref:sokal-michener-1958
 method:centroid-linkage	ref:gower-1967
 method:cfa-loading-benchmarks	ref:comrey-lee-1992
@@ -73,6 +76,9 @@ method:f-test-variances	ref:fisher-1925
 method:factor-determinacy	ref:gorsuch-1983
 method:factor-determinacy	ref:grice-2001
 method:factorial-anova	ref:fisher-1925
+method:firth-logistic	ref:firth-1993
+method:firth-logistic	ref:heinze-2002
+method:firth-multinomial	ref:firth-1993
 method:fisher-z-homogeneity	ref:hedges-olkin-1985
 method:fixed-effect-meta	ref:cochran-1954-combination
 method:fixed-effect-meta	ref:hedges-vevea-1998
@@ -83,11 +89,15 @@ method:generalized-eta-squared	ref:olejnik-algina-2003
 method:geomin	ref:browne-2001	background
 method:gfi	ref:hu-bentler-1999	background
 method:glass-delta	ref:hedges-olkin-1985	background
+method:glosh	ref:campello-2015
 method:goodman-kruskal-gamma	ref:agresti-2002	background
 method:graphical-lasso	method:lasso	background
 method:graphical-lasso	ref:banerjee-2008	background
 method:greenhouse-geisser	ref:box-1954	background
 method:greenhouse-geisser	ref:girden-1992	background
+method:haldane-correction	ref:haldane-1956
+method:hdbscan	ref:campello-2015
+method:hdbscan-membership	ref:campello-2015
 method:heterogeneity-q	ref:cochran-1954-combination
 method:hittner-overlapping-z	ref:dunn-clark-1969	background
 method:hittner-overlapping-z	ref:olkin-1967	background
@@ -109,19 +119,30 @@ method:interval-censored-cox	ref:cox-1972	background
 method:interval-censored-cox	ref:wellner-1997	background
 method:irt-true-score-equating	ref:lord-1980
 method:jonckheere-terpstra	ref:kendall-1945	background
+method:k-distance-knee	ref:satopaa-2011
 method:kaiser-normalization	ref:kaiser-1958
 method:kendall-tau	ref:kendall-1945
 method:kernel-density-estimation	ref:silverman-1986
+method:lcm-confidence-intervals	ref:eck-2021
 method:levene-test	ref:brown-forsythe-1974
 method:loading-salience	ref:comrey-lee-1992
+method:log-linear-fitted-zeros	ref:bishop-1975
+method:log-linear-fitted-zeros	ref:clogg-1987
+method:log-linear-model	ref:agresti-2002	background
+method:log-linear-model	ref:bishop-1975
+method:log-linear-sensitivity	ref:agresti-2002
+method:log-linear-structural-zeros	ref:bishop-1975
+method:log-linear-structural-zeros	ref:clogg-1987
 method:mahalanobis-outlier-cutoff	ref:tabachnick-fidell-2019
 method:mann-whitney-u	ref:wilcoxon-1945
 method:mase	ref:hyndman-athanasopoulos-2021	background
 method:mcdonald-omega	ref:revelle-condon-2019	background
 method:mcdonald-omega	ref:zinbarg-2005
+method:mdrqa-sample-radius	ref:wallot-leonardi-2018
 method:median-linkage	ref:gower-1967
 method:meta-permutation-test	method:permutation-test	background
 method:mixed-anova	ref:fisher-1925	background
+method:mle-existence-eigen	ref:eck-2021
 method:mle-scoring	ref:birnbaum-1968
 method:model-averaging	ref:burnham-anderson-2002	background
 method:modification-index	ref:sorbom-1989
@@ -135,6 +156,7 @@ method:naive-forecast	ref:hyndman-athanasopoulos-2021
 method:negative-binomial-regression	ref:nelder-wedderburn-1972	background
 method:nfi	ref:bentler-bonett-1980
 method:nfi	ref:hu-bentler-1999	background
+method:odds-ratio	ref:haldane-1956	background
 method:omega-hierarchical	ref:reise-bonifay-haviland-2013
 method:omega-hierarchical	ref:zinbarg-2005
 method:one-way-anova	ref:fisher-1925
@@ -152,6 +174,8 @@ method:phi-coefficient	ref:pearson-1900	background
 method:poisson-regression	ref:nelder-wedderburn-1972
 method:pretest-posttest-control-d	ref:morris-deshon-2002	background
 method:product-of-coefficients	ref:preacher-hayes-2008
+method:profile-penalized-likelihood	ref:heinze-2002
+method:pseudo-pair-test	ref:wallot-leonardi-2018
 method:random-effects-meta	ref:dersimonian-laird-1986
 method:random-effects-meta	ref:hedges-vevea-1998
 method:random-effects-meta	ref:hedges-olkin-1985	background
@@ -165,6 +189,8 @@ method:revelle-beta	ref:zinbarg-2005
 method:rfi	ref:hu-bentler-1999	background
 method:rmsea	ref:hu-bentler-1999	background
 method:rmsea	ref:kenny-kaniskan-mccoach-2015
+method:rqa-rr-sensitivity	ref:wallot-leonardi-2018
+method:rqa-sample-parameters	ref:wallot-leonardi-2018
 method:score-test	ref:sorbom-1989
 method:scree-test	ref:satopaa-2011	background
 method:semi-partial-correlation	method:partial-correlation
@@ -193,6 +219,7 @@ method:steiger-pattern-equality	ref:olkin-siotani-1976
 method:steiger-pattern-equality	ref:steiger-1980
 method:stuart-maxwell	ref:agresti-2002	background
 method:subgroup-analysis	ref:hedges-olkin-1985	background
+method:sufficient-margin-rule	ref:agresti-2002
 method:targeting-efficiency	ref:wright-stone-1979
 method:tau2-dersimonian-laird	ref:dersimonian-laird-1986
 method:tau2-dersimonian-laird	ref:viechtbauer-2005	background
@@ -211,6 +238,7 @@ method:type-ii-sums-of-squares	ref:speed-1978	background
 method:type-iii-sums-of-squares	ref:speed-1978
 method:unidimensionality-eigenvalue-ratio	ref:lord-1980
 method:varimax	ref:kaiser-1958
+method:ve2-surrogate-test	ref:mannattil-2017
 method:welchs-g	method:hedges-g	background
 method:welchs-g	method:welchs-d
 method:wilcoxon-r	ref:rosenthal-1991
@@ -219,6 +247,7 @@ method:williams-t2	ref:olkin-1967
 method:williams-t2	ref:steiger-1980
 method:wls-factor-analysis	ref:browne-1974
 method:wright-map	ref:wright-stone-1979
+method:x2-g2-disagreement	ref:clogg-1987
 method:zero-inflated-negative-binomial	method:zero-inflated-poisson	background
 paper:MASS	ref:venables-ripley-2002
 paper:nnet	ref:venables-ripley-2002
